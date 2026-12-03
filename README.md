@@ -102,13 +102,6 @@ Drogoz Network brings together tools for development, communications, payments, 
 </tr>
 <tr>
 <td align="center" valign="top" width="33%">
-<a href="https://github.com/deepdrogo/hyperblast-ai"><img src="assets/icons/hyperblast-ai.png" width="80" alt="HyperBlast AI"/></a><br/><br/>
-<a href="https://github.com/deepdrogo/hyperblast-ai"><b>HyperBlast AI</b></a><br/>
-<sub>AI-powered bulk email marketing with SMTP rotation, proxy support, warm-up and real-time analytics.</sub><br/><br/>
-<img src="https://img.shields.io/badge/Mail-c9a855?style=flat-square" alt="Mail"/> <img src="https://img.shields.io/badge/Live-1a1a1a?style=flat-square" alt="Live"/><br/><br/>
-<sub><a href="https://hyperblast.ai/">Website</a> · <a href="https://drogoz.network/services/HyperBlast/">Details</a> · <a href="https://t.me/hyperblast">Telegram</a> · <a href="https://github.com/deepdrogo/hyperblast-ai">Repo</a></sub>
-</td>
-<td align="center" valign="top" width="33%">
 <a href="https://github.com/deepdrogo/verifhub-ai"><img src="assets/icons/verifhub-ai.png" width="80" alt="VerifHub AI"/></a><br/><br/>
 <a href="https://github.com/deepdrogo/verifhub-ai"><b>VerifHub AI</b></a><br/>
 <sub>Live SMTP email verification, live HLR carrier lookups and breach screening — 99.2% accuracy, 4,800 records a minute, 190+ countries, prepaid per record.</sub><br/><br/>
@@ -122,8 +115,6 @@ Drogoz Network brings together tools for development, communications, payments, 
 <img src="https://img.shields.io/badge/Utilities-c9a855?style=flat-square" alt="Utilities"/> <img src="https://img.shields.io/badge/Live-1a1a1a?style=flat-square" alt="Live"/><br/><br/>
 <sub><a href="https://vadira.net/">Website</a> · <a href="https://drogoz.network/services/vadira/">Details</a> · <a href="https://t.me/vadira_net">Telegram</a> · <a href="https://github.com/deepdrogo/vadira-net">Repo</a></sub>
 </td>
-</tr>
-<tr>
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/deepdrogo/skriper-io"><img src="assets/icons/skriper-io.png" width="80" alt="Skriper"/></a><br/><br/>
 <a href="https://github.com/deepdrogo/skriper-io"><b>Skriper</b></a><br/>
@@ -131,6 +122,8 @@ Drogoz Network brings together tools for development, communications, payments, 
 <img src="https://img.shields.io/badge/Utilities-c9a855?style=flat-square" alt="Utilities"/> <img src="https://img.shields.io/badge/Live-1a1a1a?style=flat-square" alt="Live"/><br/><br/>
 <sub><a href="https://skriper.io/">Website</a> · <a href="https://drogoz.network/services/Skriper/">Details</a> · <a href="https://t.me/skriper_io">Telegram</a> · <a href="https://github.com/deepdrogo/skriper-io">Repo</a></sub>
 </td>
+</tr>
+<tr>
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/deepdrogo/mytasker"><img src="assets/icons/mytasker.png" width="80" alt="MyTasker"/></a><br/><br/>
 <a href="https://github.com/deepdrogo/mytasker"><b>MyTasker</b></a><br/>
@@ -145,8 +138,6 @@ Drogoz Network brings together tools for development, communications, payments, 
 <img src="https://img.shields.io/badge/Finance-c9a855?style=flat-square" alt="Finance"/> <img src="https://img.shields.io/badge/Live-1a1a1a?style=flat-square" alt="Live"/> <img src="https://img.shields.io/badge/Private%20deployment-1a1a1a?style=flat-square" alt="Private deployment"/><br/><br/>
 <sub><a href="https://github.com/deepdrogo/mamont-tech">Repo</a></sub>
 </td>
-</tr>
-<tr>
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/deepdrogo/drogscan"><img src="assets/icons/drogscan.png" width="80" alt="DrogScan"/></a><br/><br/>
 <a href="https://github.com/deepdrogo/drogscan"><b>DrogScan</b></a><br/>
@@ -154,6 +145,8 @@ Drogoz Network brings together tools for development, communications, payments, 
 <img src="https://img.shields.io/badge/Compliance-c9a855?style=flat-square" alt="Compliance"/> <img src="https://img.shields.io/badge/New-c9a855?style=flat-square" alt="New"/> <img src="https://img.shields.io/badge/Standalone-1a1a1a?style=flat-square" alt="Standalone product — own account and balance"/><br/><br/>
 <sub><a href="https://drogscan.com/">Website</a> · <a href="https://t.me/DrogScanBot">Telegram</a> · <a href="https://github.com/deepdrogo/drogscan">Repo</a></sub>
 </td>
+</tr>
+<tr>
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/deepdrogo/drogopay-com"><img src="assets/icons/drogopay.png" width="80" alt="DrogoPay"/></a><br/><br/>
 <a href="https://github.com/deepdrogo/drogopay-com"><b>DrogoPay</b></a><br/>
@@ -168,10 +161,7 @@ Drogoz Network brings together tools for development, communications, payments, 
 <img src="https://img.shields.io/badge/Utilities-c9a855?style=flat-square" alt="Utilities"/> <img src="https://img.shields.io/badge/New-c9a855?style=flat-square" alt="New"/> <img src="https://img.shields.io/badge/Standalone-1a1a1a?style=flat-square" alt="Standalone product — own account and billing"/><br/><br/>
 <sub><a href="https://safedesk.business/">Business</a> · <a href="https://safedesk.org/">Clients</a> · <a href="https://safedesk.business/docs">Docs</a> · <a href="https://github.com/deepdrogo/safedesk-business">Repo</a></sub>
 </td>
-</tr>
-
-<tr>
-<td align="center" valign="top" colspan="3">
+<td align="center" valign="top" width="33%">
 <a href="https://github.com/deepdrogo/masting-ai"><img src="https://raw.githubusercontent.com/deepdrogo/masting-ai/main/assets/icon.png" width="80" alt="Masting"/></a><br/><br/>
 <a href="https://github.com/deepdrogo/masting-ai"><b>Masting</b></a><br/>
 <sub>Corporate email for teams — professional mailboxes, company supervision, approved-network access and managed domains.<br/>$999/company/month after a 14-day subscription trial; three-domain combos are $399/month, including during the trial. Not bulk-email marketing.</sub><br/><br/>
@@ -201,8 +191,8 @@ Drogoz Network brings together tools for development, communications, payments, 
 | Bundle | Discount | Best for | Included |
 |---|---|---|---|
 | **Utilities** | <img src="https://img.shields.io/badge/%E2%88%922%25-c9a855?style=flat-square" alt="−2%"/> | Core utility tools | [Drog AI](https://github.com/deepdrogo/drog-ai), [MyMask AI](https://github.com/deepdrogo/mymask-ai), [Replika](https://github.com/deepdrogo/replika), [RiderSwap](https://github.com/deepdrogo/riderswap-io), [Vadira](https://github.com/deepdrogo/vadira-net), [Skriper](https://github.com/deepdrogo/skriper-io) |
-| **Traffic** | <img src="https://img.shields.io/badge/%E2%88%925%25-c9a855?style=flat-square" alt="−5%"/> | Everything for traffic ops | [Lidaro AI](https://github.com/deepdrogo/lidaro-ai), [HyperBlast AI](https://github.com/deepdrogo/hyperblast-ai), [VerifHub AI](https://github.com/deepdrogo/verifhub-ai) |
-| **All In One** | <img src="https://img.shields.io/badge/%E2%88%9210%25-c9a855?style=flat-square" alt="−10%"/> | The products listed in this bundle | [Drog AI](https://github.com/deepdrogo/drog-ai), [MyMask AI](https://github.com/deepdrogo/mymask-ai), [Replika](https://github.com/deepdrogo/replika), [Lidaro AI](https://github.com/deepdrogo/lidaro-ai), [ZOI Talks](https://github.com/deepdrogo/zoi-talks), [RiderSwap](https://github.com/deepdrogo/riderswap-io), [HyperBlast AI](https://github.com/deepdrogo/hyperblast-ai), [VerifHub AI](https://github.com/deepdrogo/verifhub-ai), [Vadira](https://github.com/deepdrogo/vadira-net), [Skriper](https://github.com/deepdrogo/skriper-io) |
+| **Traffic** | <img src="https://img.shields.io/badge/%E2%88%925%25-c9a855?style=flat-square" alt="−5%"/> | Everything for traffic ops | [Lidaro AI](https://github.com/deepdrogo/lidaro-ai), [VerifHub AI](https://github.com/deepdrogo/verifhub-ai) |
+| **All In One** | <img src="https://img.shields.io/badge/%E2%88%9210%25-c9a855?style=flat-square" alt="−10%"/> | The products listed in this bundle | [Drog AI](https://github.com/deepdrogo/drog-ai), [MyMask AI](https://github.com/deepdrogo/mymask-ai), [Replika](https://github.com/deepdrogo/replika), [Lidaro AI](https://github.com/deepdrogo/lidaro-ai), [ZOI Talks](https://github.com/deepdrogo/zoi-talks), [RiderSwap](https://github.com/deepdrogo/riderswap-io), [VerifHub AI](https://github.com/deepdrogo/verifhub-ai), [Vadira](https://github.com/deepdrogo/vadira-net), [Skriper](https://github.com/deepdrogo/skriper-io) |
 
 > **Always free, no bundle needed:** [MyTasker](https://github.com/deepdrogo/mytasker) — one control center for life, business and time; no premium tier, no trial, no paywall ([mytasker.io](https://mytasker.io/)).
 
@@ -395,7 +385,7 @@ a redesigned desktop wallet and GPU / CPU mining.
   <b>Made by <a href="https://drogoz.network">Drogoz Network</a></b><br/>
   <sub>One network — all your services · Premium SaaS Network</sub>
   <br/><br/>
-  <sub><a href="https://github.com/deepdrogo/drog-ai">Drog AI</a> · <a href="https://github.com/deepdrogo/mymask-ai">MyMask AI</a> · <a href="https://github.com/deepdrogo/replika">Replika</a> · <a href="https://github.com/deepdrogo/lidaro-ai">Lidaro AI</a> · <a href="https://github.com/deepdrogo/zoi-talks">ZOI Talks</a> · <a href="https://github.com/deepdrogo/riderswap-io">RiderSwap</a> · <a href="https://github.com/deepdrogo/hyperblast-ai">HyperBlast AI</a> · <a href="https://github.com/deepdrogo/verifhub-ai">VerifHub AI</a> · <a href="https://github.com/deepdrogo/vadira-net">Vadira</a> · <a href="https://github.com/deepdrogo/skriper-io">Skriper</a> · <a href="https://github.com/deepdrogo/mytasker">MyTasker</a> · <a href="https://github.com/deepdrogo/mamont-tech">Mamont</a> · <a href="https://github.com/deepdrogo/drogscan">DrogScan</a> · <a href="https://github.com/deepdrogo/drogopay-com">DrogoPay</a> · <a href="https://github.com/deepdrogo/safedesk-business">SafeDesk</a></sub>
+  <sub><a href="https://github.com/deepdrogo/drog-ai">Drog AI</a> · <a href="https://github.com/deepdrogo/mymask-ai">MyMask AI</a> · <a href="https://github.com/deepdrogo/replika">Replika</a> · <a href="https://github.com/deepdrogo/lidaro-ai">Lidaro AI</a> · <a href="https://github.com/deepdrogo/zoi-talks">ZOI Talks</a> · <a href="https://github.com/deepdrogo/riderswap-io">RiderSwap</a> · <a href="https://github.com/deepdrogo/verifhub-ai">VerifHub AI</a> · <a href="https://github.com/deepdrogo/vadira-net">Vadira</a> · <a href="https://github.com/deepdrogo/skriper-io">Skriper</a> · <a href="https://github.com/deepdrogo/mytasker">MyTasker</a> · <a href="https://github.com/deepdrogo/mamont-tech">Mamont</a> · <a href="https://github.com/deepdrogo/drogscan">DrogScan</a> · <a href="https://github.com/deepdrogo/drogopay-com">DrogoPay</a> · <a href="https://github.com/deepdrogo/safedesk-business">SafeDesk</a></sub>
   <br/><br/>
   <sub>© 2026 Drogoz Network. All rights reserved. Provided strictly for lawful use — see the <a href="https://drogoz.network/legal/">Legal Center</a>.</sub>
 </div>
