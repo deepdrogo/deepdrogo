@@ -1,4 +1,4 @@
-<a href="https://drogoz.network"><img src="assets/banner.svg" width="100%" alt="Drogoz Network · Founder @deepdrogo"></a>
+<a href="https://drogoz.network"><img src="assets/banner.webp" width="100%" alt="Drogoz Network · Founder @deepdrogo"></a>
 
 I'm **Drogoz**. I founded [Drogoz Network](https://drogoz.network) to build software for teams that manage projects, email and payments. My work spans backend engineering, cryptography, cybersecurity, quantum computing and blockchain.
 
