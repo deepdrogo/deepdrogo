@@ -58,9 +58,9 @@ Drogoz Network brings together tools for development, communications, payments, 
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/deepdrogo/mymask-ai"><img src="assets/icons/mymask-ai.png" width="80" alt="MyMask AI"/></a><br/><br/>
 <a href="https://github.com/deepdrogo/mymask-ai"><b>MyMask AI Studio 4.0</b></a><br/>
-<sub>Real-time face swaps and a virtual camera for Windows.<br/>One-time licenses per computer<br/>Lite &#36;1,000 · Premium &#36;2,000<br/>Pro &#36;3,499/month per computer</sub><br/><br/>
+<sub>Real-time face swaps and a virtual camera for Windows.<br/>Monthly hours per computer<br/>Lite 5 · Premium 15 · Pro unlimited<br/><a href="https://drogoz.network/login">Sign in for your individual rates</a></sub><br/><br/>
 <img src="https://img.shields.io/badge/AI-c9a855?style=flat-square" alt="AI"/> <img src="https://img.shields.io/badge/Live-1a1a1a?style=flat-square" alt="Live"/><br/><br/>
-<sub><a href="https://mymask.ai/">Website</a> · <a href="https://drogoz.network/services/MyMask/">Details</a> · <a href="https://github.com/deepdrogo/mymask-ai/blob/main/assets/MyMask-AI-Studio-4.pdf">PDF</a> · <a href="https://github.com/deepdrogo/mymask-ai#screenshots">Screenshots</a> · <a href="https://github.com/deepdrogo/mymask-ai">Repo</a></sub>
+<sub><a href="https://mymask.ai/">Website</a> · <a href="https://drogoz.network/services/MyMask/">Details</a> · <a href="https://github.com/deepdrogo/mymask-ai/blob/main/assets/MyMask-AI-Studio-4-Overview.pdf">PDF</a> · <a href="https://github.com/deepdrogo/mymask-ai#screenshots">Screenshots</a> · <a href="https://github.com/deepdrogo/mymask-ai">Repo</a></sub>
 </td>
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/deepdrogo/replika"><img src="assets/icons/replika.png" width="80" alt="Replika"/></a><br/><br/>
