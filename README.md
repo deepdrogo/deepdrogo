@@ -260,52 +260,74 @@ camera-enabled Pokerface tables and a community-focused interface.
 
 <div align="center">
 
-<a href="https://genoryn.io/"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/genoryn/genoryn/main/docs/images/banner-light.png"><img src="https://raw.githubusercontent.com/genoryn/genoryn/main/docs/images/banner-dark.png" width="100%" alt="Genoryn Krypton — quantum-resistant, private money"/></picture></a>
+<a href="https://genoryn.io/"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/genoryn/genoryn/f81181e1a62b6292ea919cbbcd4cfdc043f7230b/docs/images/banner-light.png"><img src="https://raw.githubusercontent.com/genoryn/genoryn/f81181e1a62b6292ea919cbbcd4cfdc043f7230b/docs/images/banner-dark.png" width="100%" alt="Genoryn Krypton (GNR)"/></picture></a>
 
-### Genoryn Krypton · Private digital cash, reimagined
+### Genoryn Krypton · Wallets and network tools
 
 **An independent open-source project supported by Drogoz Network.**
 
-Rust-based digital cash with shielded transfers, a 21 million GNR cap,<br/>
-a redesigned desktop wallet and GPU / CPU mining.
+Send and receive shielded GNR payments on desktop, Android or in your browser.<br/>
+Version 1.0.81 adds market depth and capitalization to the desktop and web exchange.
+
+<b><a href="https://genoryn.io/">Website</a></b> ·
+<a href="https://genoryn.io/download">Wallets</a> ·
+<a href="https://github.com/genoryn/genoryn/releases/tag/v1.0.81">Release notes</a> ·
+<a href="https://genoryn.io/docs">Documentation</a> ·
+<a href="https://github.com/genoryn/genoryn">Official source</a>
 
 </div>
 
 <table>
 <tr>
-<td valign="top" width="33%"><b>01 · Post-quantum design</b><br/><br/><sub>zk-STARK spending proofs and hybrid ML-KEM encryption, as documented by the project. No independent security audit yet.</sub></td>
-<td valign="top" width="33%"><b>02 · Wallet &amp; verification</b><br/><br/><sub>Several wallets with individual passwords and one combined balance. Network charts, light-client verification or your own full node, private transfers and payment proofs.</sub></td>
-<td valign="top" width="33%"><b>03 · GPU &amp; CPU mining</b><br/><br/><sub>KryptoHash proof of work with proportional mining rewards. The published schedule starts at 5 GNR per block, with halvings every 2,100,000 blocks.</sub></td>
+<td width="50%" valign="top">
+<b>Windows &amp; Linux</b><br/><br/>
+<a href="https://raw.githubusercontent.com/genoryn/genoryn/f81181e1a62b6292ea919cbbcd4cfdc043f7230b/docs/images/wallet-v1.0.77.png"><img src="https://raw.githubusercontent.com/genoryn/genoryn/f81181e1a62b6292ea919cbbcd4cfdc043f7230b/docs/images/wallet-v1.0.77.png" width="100%" alt="Desktop wallet with account selector, payment controls and network map"/></a><br/>
+<sub>Switch wallets, review payments and follow network activity on the map.</sub>
+</td>
+<td width="50%" valign="top">
+<b>GNR/BTC market</b><br/><br/>
+<a href="https://raw.githubusercontent.com/genoryn/genoryn/f81181e1a62b6292ea919cbbcd4cfdc043f7230b/docs/images/market-v1.0.81.png"><img src="https://raw.githubusercontent.com/genoryn/genoryn/f81181e1a62b6292ea919cbbcd4cfdc043f7230b/docs/images/market-v1.0.81.png" width="100%" alt="Desktop exchange showing bids, asks and order book depth"/></a><br/>
+<sub>Compare buy and sell offers and see how much GNR is listed at each price.</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<b>Chrome, Brave &amp; Edge</b><br/><br/>
+<a href="https://raw.githubusercontent.com/genoryn/genoryn/f81181e1a62b6292ea919cbbcd4cfdc043f7230b/docs/images/extension-v1.0.77.png"><img src="https://raw.githubusercontent.com/genoryn/genoryn/f81181e1a62b6292ea919cbbcd4cfdc043f7230b/docs/images/extension-v1.0.77.png" width="100%" alt="Browser extension with payment controls, history and contacts"/></a><br/>
+<sub>Open the browser wallet in a tab to send GNR, manage contacts and check payment history.</sub>
+</td>
+<td width="50%" valign="top">
+<b>Mining dashboard</b><br/><br/>
+<a href="https://raw.githubusercontent.com/genoryn/genoryn/f81181e1a62b6292ea919cbbcd4cfdc043f7230b/docs/images/mining-v1.0.77.png"><img src="https://raw.githubusercontent.com/genoryn/genoryn/f81181e1a62b6292ea919cbbcd4cfdc043f7230b/docs/images/mining-v1.0.77.png" width="100%" alt="KryptoHash mining dashboard with hardware and network statistics"/></a><br/>
+<sub>Choose CPU or GPU mining and track the hash rate on Windows and Linux.</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<b>macOS 14+ · Preview</b><br/><br/>
+<a href="https://raw.githubusercontent.com/genoryn/genoryn/f81181e1a62b6292ea919cbbcd4cfdc043f7230b/website/assets/shots/macos-market-v1.0.81.jpg"><img src="https://raw.githubusercontent.com/genoryn/genoryn/f81181e1a62b6292ea919cbbcd4cfdc043f7230b/website/assets/shots/macos-market-v1.0.81.jpg" width="100%" alt="Genoryn on macOS with the GNR/BTC order book and Quick Swap"/></a><br/>
+<sub>The preview for Apple silicon and Intel includes Quick Swap and a full node. Mining is unavailable on macOS.</sub>
+</td>
+<td width="50%" valign="top">
+<b>Android 9+</b><br/><br/>
+<div align="center">
+<a href="https://raw.githubusercontent.com/genoryn/genoryn/f81181e1a62b6292ea919cbbcd4cfdc043f7230b/docs/images/android-home-v1.0.78.png"><img src="https://raw.githubusercontent.com/genoryn/genoryn/f81181e1a62b6292ea919cbbcd4cfdc043f7230b/docs/images/android-home-v1.0.78.png" width="31%" alt="Android wallet overview"/></a>
+<a href="https://raw.githubusercontent.com/genoryn/genoryn/f81181e1a62b6292ea919cbbcd4cfdc043f7230b/docs/images/android-send-v1.0.78.png"><img src="https://raw.githubusercontent.com/genoryn/genoryn/f81181e1a62b6292ea919cbbcd4cfdc043f7230b/docs/images/android-send-v1.0.78.png" width="31%" alt="Android payment form with a QR scanner and fee summary"/></a>
+<a href="https://raw.githubusercontent.com/genoryn/genoryn/f81181e1a62b6292ea919cbbcd4cfdc043f7230b/website/assets/shots/android-history-v1.0.78.png"><img src="https://raw.githubusercontent.com/genoryn/genoryn/f81181e1a62b6292ea919cbbcd4cfdc043f7230b/website/assets/shots/android-history-v1.0.78.png" width="31%" alt="Android payment history and filters"/></a>
+</div>
+<sub>Scan a QR code, check the fee before sending and review past payments.</sub>
+</td>
 </tr>
 </table>
-
-### Current Krypton interface
-
-<table>
-<tr>
-<td width="50%"><a href="https://raw.githubusercontent.com/genoryn/genoryn/main/docs/images/wallet.webp?v=20261104"><img src="https://raw.githubusercontent.com/genoryn/genoryn/main/docs/images/wallet.webp?v=20261104" alt="Genoryn Krypton updated network overview and live charts" width="100%"/></a></td>
-<td width="50%"><a href="https://raw.githubusercontent.com/genoryn/genoryn/main/docs/images/wallets.webp?v=20261104"><img src="https://raw.githubusercontent.com/genoryn/genoryn/main/docs/images/wallets.webp?v=20261104" alt="Genoryn Krypton multi-wallet tab with individual locks and combined balance" width="100%"/></a></td>
-</tr>
-<tr><td align="center">Network &amp; mining overview</td><td align="center">Several wallets, one total</td></tr>
-<tr>
-<td width="50%"><a href="https://raw.githubusercontent.com/genoryn/genoryn/main/docs/images/mining.webp?v=20261104"><img src="https://raw.githubusercontent.com/genoryn/genoryn/main/docs/images/mining.webp?v=20261104" alt="Genoryn Krypton mining controls and proportional reward display" width="100%"/></a></td>
-<td width="50%"><a href="https://raw.githubusercontent.com/genoryn/genoryn/main/docs/images/proofs.webp?v=20261104"><img src="https://raw.githubusercontent.com/genoryn/genoryn/main/docs/images/proofs.webp?v=20261104" alt="Genoryn Krypton history and payment proof verification" width="100%"/></a></td>
-</tr>
-<tr><td align="center">GPU / CPU mining</td><td align="center">Payment proofs</td></tr>
-</table>
-
-<sub>Current project-published Krypton screenshots, reviewed November 4, 2026. The overview displays a mainnet-labelled snapshot; the multi-wallet, mining and proof views are devnet examples. Displayed balances, network figures and rewards are illustrative, time-specific UI content, not live statistics or earnings promises.</sub>
 
 <div align="center">
-<br/>
-<b><a href="https://genoryn.io/">Website</a></b> ·
-<a href="https://genoryn.io/explorer.html">Explorer</a> ·
-<a href="https://github.com/genoryn/genoryn/releases/latest">Downloads</a> ·
-<a href="https://genoryn.io/docs.html">Documentation</a> ·
-<a href="https://github.com/genoryn/genoryn">Official source</a> ·
-<a href="https://github.com/genoryn/genoryn/blob/main/SECURITY.md">Security</a>
+
+<a href="https://drogoz.network/projects/#genoryn">Full gallery on Drogoz</a> ·
+<a href="https://genoryn.io/explorer">Block explorer</a> ·
+<a href="https://genoryn.io/network-map">Network map</a> ·
+<a href="https://genoryn.io/audits">Security reviews</a>
 <br/><br/>
-<sub>Krypton is a new network, not a promise that legacy GENORYN wallets or balances migrate. Use current official instructions. Not independently audited; not investment advice.</sub>
+<sub>Genoryn’s screenshots show example balances and offers across several builds. The project reports that a full independent audit is still pending.</sub>
 </div>
 
 <br/>
