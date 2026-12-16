@@ -334,6 +334,82 @@ Version 1.0.81 adds market depth and capitalization to the desktop and web excha
 
 <img src="assets/divider.svg" width="100%" height="4" alt=""/>
 
+<div align="center">
+
+<a href="https://qubiqoin.com/"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/qubiqoin/qubiqoin/789881d896c34ff1ccf69a644301e4a32d71564b7775b26b18493bd999b02acb/design/assets/icons/readme-banner-light.png"><img src="https://raw.githubusercontent.com/qubiqoin/qubiqoin/789881d896c34ff1ccf69a644301e4a32d71564b7775b26b18493bd999b02acb/design/assets/icons/readme-banner-dark.png" width="100%" alt="QUBIQOIN (QBQ)"/></picture></a>
+
+### QUBIQOIN · Wallets and network tools
+
+**An independent open-source project supported by Drogoz Network.**
+
+QUBIQOIN records QBQ payments on a public ledger. Each spend requires two post-quantum signatures.<br/>
+Version 1.2.10 brings quoted replies, mentions and compact reactions to Talks on Windows and the web.
+
+<b><a href="https://qubiqoin.com/">Website</a></b> ·
+<a href="https://qubiqoin.org/download/">Wallets</a> ·
+<a href="https://github.com/qubiqoin/qubiqoin/releases/tag/v1.2.10">Release notes</a> ·
+<a href="https://qubiqoin.org/docs/">Documentation</a> ·
+<a href="https://github.com/qubiqoin/qubiqoin">Official source</a>
+
+</div>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<b>Windows wallet</b><br/><br/>
+<a href="https://raw.githubusercontent.com/qubiqoin/qubiqoin/789881d896c34ff1ccf69a644301e4a32d71564b7775b26b18493bd999b02acb/docs/images/wallet-overview.png"><img src="https://raw.githubusercontent.com/qubiqoin/qubiqoin/789881d896c34ff1ccf69a644301e4a32d71564b7775b26b18493bd999b02acb/docs/images/wallet-overview.png" width="100%" alt="Windows wallet with QBQ balances, recent payments and network status"/></a><br/>
+<sub>Check available funds, follow incoming payments and review recent activity.</sub>
+</td>
+<td width="50%" valign="top">
+<b>Q-ID names</b><br/><br/>
+<a href="https://raw.githubusercontent.com/qubiqoin/qubiqoin/789881d896c34ff1ccf69a644301e4a32d71564b7775b26b18493bd999b02acb/docs/images/wallet-q-id.png"><img src="https://raw.githubusercontent.com/qubiqoin/qubiqoin/789881d896c34ff1ccf69a644301e4a32d71564b7775b26b18493bd999b02acb/docs/images/wallet-q-id.png" width="100%" alt="Q-ID name search and registered addresses in the desktop wallet"/></a><br/>
+<sub>Look up a readable name and check the payment address it points to.</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<b>Chrome · 1.2.9</b><br/><br/>
+<a href="https://raw.githubusercontent.com/qubiqoin/qubiqoin/789881d896c34ff1ccf69a644301e4a32d71564b7775b26b18493bd999b02acb/docs/images/chrome.png"><img src="https://raw.githubusercontent.com/qubiqoin/qubiqoin/789881d896c34ff1ccf69a644301e4a32d71564b7775b26b18493bd999b02acb/docs/images/chrome.png" width="100%" alt="Chrome extension showing the public QBQ and Bitcoin request board"/></a><br/>
+<sub>Review signed QBQ/BTC requests in the extension. Mainnet swap settlement is disabled.</sub>
+</td>
+<td width="50%" valign="top">
+<b>Mining dashboard</b><br/><br/>
+<a href="https://raw.githubusercontent.com/qubiqoin/qubiqoin/789881d896c34ff1ccf69a644301e4a32d71564b7775b26b18493bd999b02acb/docs/images/wallet-mining.png"><img src="https://raw.githubusercontent.com/qubiqoin/qubiqoin/789881d896c34ff1ccf69a644301e4a32d71564b7775b26b18493bd999b02acb/docs/images/wallet-mining.png" width="100%" alt="Desktop mining dashboard showing device selection and recent shares"/></a><br/>
+<sub>Choose a CPU or GPU and track the hash rate and recent shares.</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<b>Talks · 1.2.10</b><br/><br/>
+<a href="https://raw.githubusercontent.com/qubiqoin/qubiqoin/789881d896c34ff1ccf69a644301e4a32d71564b7775b26b18493bd999b02acb/docs/images/site-talks-mention.png"><img src="https://raw.githubusercontent.com/qubiqoin/qubiqoin/789881d896c34ff1ccf69a644301e4a32d71564b7775b26b18493bd999b02acb/docs/images/site-talks-mention.png" width="100%" alt="A quoted reply with mention suggestions in QUBIQOIN Talks"/></a><br/>
+<sub>Reply to a message or mention someone in the public conversation shared by Windows and the web.</sub>
+</td>
+<td width="50%" valign="top">
+<b>Android · 1.2.9</b><br/><br/>
+<div align="center">
+<a href="https://raw.githubusercontent.com/qubiqoin/qubiqoin/789881d896c34ff1ccf69a644301e4a32d71564b7775b26b18493bd999b02acb/integrations/android/screenshots/android-home.png"><img src="https://raw.githubusercontent.com/qubiqoin/qubiqoin/789881d896c34ff1ccf69a644301e4a32d71564b7775b26b18493bd999b02acb/integrations/android/screenshots/android-home.png" width="31%" alt="Android wallet overview with wallet switcher"/></a>
+<a href="https://raw.githubusercontent.com/qubiqoin/qubiqoin/789881d896c34ff1ccf69a644301e4a32d71564b7775b26b18493bd999b02acb/integrations/android/screenshots/android-source.png"><img src="https://raw.githubusercontent.com/qubiqoin/qubiqoin/789881d896c34ff1ccf69a644301e4a32d71564b7775b26b18493bd999b02acb/integrations/android/screenshots/android-source.png" width="31%" alt="Selecting a payment source on Android"/></a>
+<a href="https://raw.githubusercontent.com/qubiqoin/qubiqoin/789881d896c34ff1ccf69a644301e4a32d71564b7775b26b18493bd999b02acb/integrations/android/screenshots/android-network.png"><img src="https://raw.githubusercontent.com/qubiqoin/qubiqoin/789881d896c34ff1ccf69a644301e4a32d71564b7775b26b18493bd999b02acb/integrations/android/screenshots/android-network.png" width="31%" alt="QUBIQOIN network globe on Android"/></a>
+</div>
+<sub>Switch wallets, label addresses and choose which address covers a payment and its fee.</sub>
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+<a href="https://drogoz.network/projects/#qubiqoin">Full gallery on Drogoz</a> ·
+<a href="https://qubiqoin.com/explorer/">Block explorer</a> ·
+<a href="https://qubiqoin.com/network/#map">DNA map</a> ·
+<a href="https://github.com/qubiqoin/qubiqoin/blob/main/SECURITY.md">Security</a>
+<br/><br/>
+<sub>Official screenshots include sample balances and test networks. QUBIQOIN reports internal reviews and no independent audit.</sub>
+</div>
+
+<br/>
+
+<img src="assets/divider.svg" width="100%" height="4" alt=""/>
+
 ## 🧰 Tech stack
 
 <div align="center">
