@@ -2,19 +2,11 @@
 
 <a href="https://drogoz.network"><img src="assets/banner.svg" width="100%" alt="Drogoz Network — One network, all your services"/></a>
 
-<br/>
-
 <a href="https://drogoz.network"><img src="assets/badges/link-website-drogoz-network.svg" alt="Website"/></a>
 <a href="https://t.me/drogoz"><img src="assets/badges/link-telegram-drogoz.svg" alt="Telegram"/></a>
 <a href="mailto:hello@drogoz.network"><img src="assets/badges/link-email-hello-drogoz-network.svg" alt="Email"/></a>
 <a href="https://drogoz.network"><img src="assets/badges/link-premium-saas-network.svg" alt="Premium SaaS Network"/></a>
 <img src="https://komarev.com/ghpvc/?username=deepdrogo&amp;color=414141&amp;style=for-the-badge&amp;label=PROFILE%20VIEWS" alt="Profile views"/>
-
-<br/><br/>
-
-<sub><b>Open-source projects we support</b></sub>
-
-<a href="#genoryn"><img src="assets/supported/genoryn/feature.png" width="49%" alt="Genoryn Krypton (GNR) — view gallery"/></a> <a href="#qubiqoin"><img src="assets/supported/qubiqoin/feature.png" width="49%" alt="QUBIQOIN (QBQ) — view gallery"/></a>
 
 </div>
 
@@ -261,9 +253,78 @@ camera-enabled Pokerface tables and a community-focused interface.
 
 <img src="assets/divider.svg" width="100%" height="4" alt=""/>
 
-## 🤝 Open-source projects I support
+## 🧰 Tech stack
 
-<a name="genoryn"></a>
+<div align="center">
+
+<img src="assets/badges/link-cryptography.svg" alt="Cryptography"/> <img src="assets/badges/link-cybersecurity.svg" alt="Cybersecurity"/> <img src="assets/badges/link-quantum-computing.svg" alt="Quantum Computing"/> <img src="assets/badges/link-backend-engineering.svg" alt="Backend"/> <img src="assets/badges/link-blockchain.svg" alt="Blockchain"/> <img src="assets/badges/link-ai-systems.svg" alt="AI"/>
+
+<br/><br/>
+
+<a href="https://skillicons.dev"><img src="assets/icons/skill-icons.svg" alt="Python, Django, PostgreSQL, Redis, JavaScript, TypeScript, SolidJS, Flutter, Dart, Solidity, Docker, Linux, Nginx, Bash, Git, GitHub, Windows"/></a>
+
+<br/><br/>
+
+<sub>Django · PostgreSQL · Redis · Celery back-ends · WebSocket real-time delivery · CUDA-accelerated neural pipelines · Ethereum / ERC-20 tooling · native Windows desktop clients · Telegram automation</sub>
+
+</div>
+
+<img src="assets/divider.svg" width="100%" height="4" alt=""/>
+
+## 📊 GitHub stats
+
+<div align="center">
+
+<img src="https://github-readme-stats-one-bice.vercel.app/api?username=deepdrogo&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=000000&title_color=f5f5f5&text_color=e5e5e5&icon_color=c9c9c9&border_color=1f1f1f" height="170" alt="GitHub stats"/>
+<img src="https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=deepdrogo&layout=compact&langs_count=8&hide_border=true&bg_color=000000&title_color=f5f5f5&text_color=e5e5e5&icon_color=c9c9c9&border_color=1f1f1f" height="170" alt="Top languages"/>
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=deepdrogo&hide_border=true&background=000000&border=1f1f1f&ring=c9c9c9&fire=ffffff&currStreakLabel=c9c9c9&sideLabels=ffffff&currStreakNum=ffffff&sideNums=ffffff&dates=a3a3a3&stroke=1f1f1f" alt="GitHub streak"/>
+
+</div>
+
+<img src="assets/divider.svg" width="100%" height="4" alt=""/>
+
+## 📬 Contact
+
+<div align="center">
+
+| Channel | Link |
+|---|---|
+| 🌐 **Website** | [drogoz.network](https://drogoz.network) |
+| ✈️ **Telegram** | [@drogoz](https://t.me/drogoz) — registration, demonstrations and support |
+| ✉️ **Email** | [hello@drogoz.network](mailto:hello@drogoz.network) |
+| 🔐 **Client panel** | [drogoz.network/accounts/login](https://drogoz.network/accounts/login/) |
+| 📑 **Presentation** | [Catalog & presentation PDFs](https://drogoz.network/presentation/) |
+| ⚖️ **Legal Center** | [Terms](https://drogoz.network/legal/terms-of-service/) · [Acceptable Use](https://drogoz.network/legal/acceptable-use-policy/) · [Privacy](https://drogoz.network/legal/privacy-policy/) · [Refunds](https://drogoz.network/legal/refund-policy/) · [Compliance](https://drogoz.network/legal/compliance-policy/) |
+
+<br/>
+
+**Ready to get started?** Registration is handled by our team — get in touch and receive personal access.
+
+<a href="https://t.me/drogoz"><img src="assets/badges/link-contact-on-telegram.svg" alt="Contact on Telegram"/></a>
+<a href="https://drogoz.network/accounts/login/"><img src="assets/badges/link-log-in.svg" alt="Log in"/></a>
+
+</div>
+
+<br/>
+
+<img src="assets/divider.svg" width="100%" height="4" alt=""/>
+
+## Open-source projects Drogoz likes
+
+**Genoryn Krypton** lets you send shielded GNR payments from a desktop, a browser or an Android phone. The desktop wallet also shows activity across the network on a map.
+
+**QUBIQOIN** gives payment addresses readable names called Q-IDs. You can look up a name and check the full address before sending QBQ.
+
+<div align="center">
+
+<a href="#user-content-genoryn"><img src="assets/supported/genoryn/feature.png" width="406" alt="Genoryn Krypton (GNR) — view gallery"/></a> <a href="#user-content-qubiqoin"><img src="assets/supported/qubiqoin/feature.png" width="406" alt="QUBIQOIN (QBQ) — view gallery"/></a>
+
+</div>
+
+<a name="genoryn"></a><br/><br/>
 
 <div align="center">
 
@@ -271,9 +332,6 @@ camera-enabled Pokerface tables and a community-focused interface.
 
 ### Genoryn Krypton · Wallets and network tools
 
-**An independent open-source project supported by Drogoz Network.**
-
-Send and receive shielded GNR payments on desktop, Android or in your browser.<br/>
 Version 1.0.86 puts funding controls above the desktop order book and lists available offers in Quick Swap.
 
 <b><a href="https://genoryn.io/">Website</a></b> ·
@@ -337,19 +395,15 @@ Version 1.0.86 puts funding controls above the desktop order book and lists avai
 <sub>Genoryn’s screenshots show example balances and offers across several builds. The project reports that a full independent audit is still pending.</sub>
 </div>
 
-<br/>
+<a name="qubiqoin"></a><br/>
 
 <img src="assets/divider.svg" width="100%" height="4" alt=""/>
-
-<a name="qubiqoin"></a>
 
 <div align="center">
 
 <a href="https://qubiqoin.com/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/supported/qubiqoin/readme-banner-light.png"><img src="assets/supported/qubiqoin/readme-banner-dark.png" width="100%" alt="QUBIQOIN (QBQ)"/></picture></a>
 
 ### QUBIQOIN · Wallets and network tools
-
-**An independent open-source project supported by Drogoz Network.**
 
 QUBIQOIN records QBQ payments on a public ledger. Each spend requires two post-quantum signatures.<br/>
 Version 1.3.11 limits the QBQ/BTC exchange to viewing earlier requests and cancelling your own.
@@ -413,65 +467,6 @@ Version 1.3.11 limits the QBQ/BTC exchange to viewing earlier requests and cance
 <a href="https://github.com/qubiqoin/qubiqoin/blob/main/SECURITY.md">Security</a>
 <br/><br/>
 <sub>Official screenshots include sample balances and test networks. QUBIQOIN reports internal reviews and no independent audit.</sub>
-</div>
-
-<br/>
-
-<img src="assets/divider.svg" width="100%" height="4" alt=""/>
-
-## 🧰 Tech stack
-
-<div align="center">
-
-<img src="assets/badges/link-cryptography.svg" alt="Cryptography"/> <img src="assets/badges/link-cybersecurity.svg" alt="Cybersecurity"/> <img src="assets/badges/link-quantum-computing.svg" alt="Quantum Computing"/> <img src="assets/badges/link-backend-engineering.svg" alt="Backend"/> <img src="assets/badges/link-blockchain.svg" alt="Blockchain"/> <img src="assets/badges/link-ai-systems.svg" alt="AI"/>
-
-<br/><br/>
-
-<a href="https://skillicons.dev"><img src="assets/icons/skill-icons.svg" alt="Python, Django, PostgreSQL, Redis, JavaScript, TypeScript, SolidJS, Flutter, Dart, Solidity, Docker, Linux, Nginx, Bash, Git, GitHub, Windows"/></a>
-
-<br/><br/>
-
-<sub>Django · PostgreSQL · Redis · Celery back-ends · WebSocket real-time delivery · CUDA-accelerated neural pipelines · Ethereum / ERC-20 tooling · native Windows desktop clients · Telegram automation</sub>
-
-</div>
-
-<img src="assets/divider.svg" width="100%" height="4" alt=""/>
-
-## 📊 GitHub stats
-
-<div align="center">
-
-<img src="https://github-readme-stats-one-bice.vercel.app/api?username=deepdrogo&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=000000&title_color=f5f5f5&text_color=e5e5e5&icon_color=c9c9c9&border_color=1f1f1f" height="170" alt="GitHub stats"/>
-<img src="https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=deepdrogo&layout=compact&langs_count=8&hide_border=true&bg_color=000000&title_color=f5f5f5&text_color=e5e5e5&icon_color=c9c9c9&border_color=1f1f1f" height="170" alt="Top languages"/>
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=deepdrogo&hide_border=true&background=000000&border=1f1f1f&ring=c9c9c9&fire=ffffff&currStreakLabel=c9c9c9&sideLabels=ffffff&currStreakNum=ffffff&sideNums=ffffff&dates=a3a3a3&stroke=1f1f1f" alt="GitHub streak"/>
-
-</div>
-
-<img src="assets/divider.svg" width="100%" height="4" alt=""/>
-
-## 📬 Contact
-
-<div align="center">
-
-| Channel | Link |
-|---|---|
-| 🌐 **Website** | [drogoz.network](https://drogoz.network) |
-| ✈️ **Telegram** | [@drogoz](https://t.me/drogoz) — registration, demonstrations and support |
-| ✉️ **Email** | [hello@drogoz.network](mailto:hello@drogoz.network) |
-| 🔐 **Client panel** | [drogoz.network/accounts/login](https://drogoz.network/accounts/login/) |
-| 📑 **Presentation** | [Catalog & presentation PDFs](https://drogoz.network/presentation/) |
-| ⚖️ **Legal Center** | [Terms](https://drogoz.network/legal/terms-of-service/) · [Acceptable Use](https://drogoz.network/legal/acceptable-use-policy/) · [Privacy](https://drogoz.network/legal/privacy-policy/) · [Refunds](https://drogoz.network/legal/refund-policy/) · [Compliance](https://drogoz.network/legal/compliance-policy/) |
-
-<br/>
-
-**Ready to get started?** Registration is handled by our team — get in touch and receive personal access.
-
-<a href="https://t.me/drogoz"><img src="assets/badges/link-contact-on-telegram.svg" alt="Contact on Telegram"/></a>
-<a href="https://drogoz.network/accounts/login/"><img src="assets/badges/link-log-in.svg" alt="Log in"/></a>
-
 </div>
 
 <br/>
