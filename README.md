@@ -28,7 +28,7 @@ Drogoz Network brings together tools for development, communications, payments, 
 
 <br/>
 
-<img src="assets/badges/link-16-listed-products.svg" alt="16 listed products"/> <img src="assets/badges/link-99-9-uptime.svg" alt="99.9% uptime"/> <img src="assets/badges/link-100-free-live-demo.svg" alt="Free live demonstration"/>
+<img src="assets/badges/link-11-selected-products.svg" alt="11 selected products"/> <img src="assets/badges/link-99-9-uptime.svg" alt="99.9% uptime"/> <img src="assets/badges/link-100-free-live-demo.svg" alt="Free live demonstration"/>
 
 <br/><br/>
 
@@ -67,21 +67,14 @@ Drogoz Network brings together tools for development, communications, payments, 
 <sub><a href="https://replika.software/">Website</a> · <a href="https://drogoz.network/services/replika/">Details</a> · <a href="https://t.me/replika_pro">Telegram</a> · <a href="https://github.com/deepdrogo/replika">Repo</a></sub>
 </td>
 <td align="center" valign="top" width="33%">
-<a href="https://github.com/deepdrogo/lidaro-ai"><img src="assets/icons/lidaro-ai.png" width="80" alt="Lidaro AI"/></a><br/><br/>
-<a href="https://github.com/deepdrogo/lidaro-ai"><b>Lidaro AI</b></a><br/>
-<sub>Live lead marketplace connecting media buyers on Meta, Google and TikTok with the offices that buy their leads.</sub><br/><br/>
-<img src="assets/badges/leads.svg" alt="Leads"/> <img src="assets/badges/featured.svg" alt="Featured"/><br/><br/>
-<sub><a href="https://lidaro.ai/">Website</a> · <a href="https://drogoz.network/services/Lidaro/">Details</a> · <a href="https://github.com/deepdrogo/lidaro-ai">Repo</a></sub>
-</td>
-</tr>
-<tr>
-<td align="center" valign="top" width="33%">
 <a href="https://github.com/deepdrogo/zoi-talks"><img src="assets/icons/zoi-talks.png" width="80" alt="ZOI Talks"/></a><br/><br/>
 <a href="https://github.com/deepdrogo/zoi-talks"><b>ZOI Talks</b></a><br/>
 <sub>Browser dialer for teams that live on the phone — real calls from your own numbers, with built-in number protection.</sub><br/><br/>
 <img src="assets/badges/dialer.svg" alt="Dialer"/> <img src="assets/badges/live.svg" alt="Live"/><br/><br/>
 <sub><a href="https://zoitalks.com/">Website</a> · <a href="https://drogoz.network/services/zoi-dialer/">Details</a> · <a href="https://github.com/deepdrogo/zoi-talks">Repo</a></sub>
 </td>
+</tr>
+<tr>
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/deepdrogo/riderswap-io"><img src="assets/icons/riderswap-io.png" width="80" alt="RiderSwap"/></a><br/><br/>
 <a href="https://github.com/deepdrogo/riderswap-io"><b>RiderSwap</b></a><br/>
@@ -96,8 +89,6 @@ Drogoz Network brings together tools for development, communications, payments, 
 <img src="assets/badges/verify.svg" alt="Verify"/> <img src="assets/badges/live.svg" alt="Live"/><br/><br/>
 <sub><a href="https://verifhub.ai/">Website</a> · <a href="https://drogoz.network/services/VerifHub/">Details</a> · <a href="https://github.com/deepdrogo/verifhub-ai">Repo</a></sub>
 </td>
-</tr>
-<tr>
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/deepdrogo/vadira-net"><img src="assets/icons/vadira-net.png" width="80" alt="Vadira"/></a><br/><br/>
 <a href="https://github.com/deepdrogo/vadira-net"><b>Vadira</b></a><br/>
@@ -105,28 +96,14 @@ Drogoz Network brings together tools for development, communications, payments, 
 <img src="assets/badges/utilities.svg" alt="Utilities"/> <img src="assets/badges/live.svg" alt="Live"/><br/><br/>
 <sub><a href="https://vadira.net/">Website</a> · <a href="https://drogoz.network/services/vadira/">Details</a> · <a href="https://t.me/vadira_net">Telegram</a> · <a href="https://github.com/deepdrogo/vadira-net">Repo</a></sub>
 </td>
+</tr>
+<tr>
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/deepdrogo/skriper-io"><img src="assets/icons/skriper-io.png" width="80" alt="Skriper"/></a><br/><br/>
 <a href="https://github.com/deepdrogo/skriper-io"><b>Skriper</b></a><br/>
 <sub>Browser-extension platform for support chat replacement, code injection, header & cookie handling, with a multi-agent CRM.</sub><br/><br/>
 <img src="assets/badges/utilities.svg" alt="Utilities"/> <img src="assets/badges/live.svg" alt="Live"/><br/><br/>
 <sub><a href="https://skriper.io/">Website</a> · <a href="https://drogoz.network/services/Skriper/">Details</a> · <a href="https://t.me/skriper_io">Telegram</a> · <a href="https://github.com/deepdrogo/skriper-io">Repo</a></sub>
-</td>
-<td align="center" valign="top" width="33%">
-<a href="https://github.com/deepdrogo/mytasker"><img src="assets/icons/mytasker.png" width="80" alt="MyTasker"/></a><br/><br/>
-<a href="https://github.com/deepdrogo/mytasker"><b>MyTasker</b></a><br/>
-<sub>An always-free control center for tasks, projects, prompts, routines, time tracking and teams — with a Telegram bot. Open source.</sub><br/><br/>
-<img src="assets/badges/utilities.svg" alt="Utilities"/> <img src="assets/badges/new.svg" alt="New"/> <img src="assets/badges/always-free.svg" alt="Always free"/><br/><br/>
-<sub><a href="https://mytasker.io/">Website</a> · <a href="https://drogoz.network/services/mytasker/">Details</a> · <a href="https://t.me/mytaskerproductiondrogoz_bot">Telegram</a> · <a href="https://github.com/deepdrogo/mytasker">Source code</a></sub>
-</td>
-</tr>
-<tr>
-<td align="center" valign="top" width="33%">
-<a href="https://github.com/deepdrogo/mamont-tech"><img src="assets/icons/mamont-tech.png" width="80" alt="Mamont"/></a><br/><br/>
-<a href="https://github.com/deepdrogo/mamont-tech"><b>Mamont</b></a><br/>
-<sub>Crypto-financial operations and accounting platform: an auditable chain from blockchain event to report, no economic event counted twice — with Team Chat and Telegram bots inside. Monthly licence.</sub><br/><br/>
-<img src="assets/badges/finance.svg" alt="Finance"/> <img src="assets/badges/live.svg" alt="Live"/> <img src="assets/badges/private-deployment.svg" alt="Private deployment"/><br/><br/>
-<sub><a href="https://github.com/deepdrogo/mamont-tech">Repo</a></sub>
 </td>
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/deepdrogo/drogscan"><img src="assets/icons/drogscan.png" width="80" alt="DrogScan"/></a><br/><br/>
@@ -181,10 +158,8 @@ Drogoz Network brings together tools for development, communications, payments, 
 | Bundle | Discount | Best for | Included |
 |---|---|---|---|
 | **Utilities** | <img src="assets/badges/discount-2.svg" alt="−2%"/> | Core utility tools | [MyMask AI](https://github.com/deepdrogo/mymask-ai), [Replika](https://github.com/deepdrogo/replika), [RiderSwap](https://github.com/deepdrogo/riderswap-io), [Vadira](https://github.com/deepdrogo/vadira-net), [Skriper](https://github.com/deepdrogo/skriper-io) |
-| **Traffic** | <img src="assets/badges/discount-5.svg" alt="−5%"/> | Everything for traffic ops | [Lidaro AI](https://github.com/deepdrogo/lidaro-ai), [VerifHub AI](https://github.com/deepdrogo/verifhub-ai) |
-| **All In One** | <img src="assets/badges/discount-10.svg" alt="−10%"/> | The products listed in this bundle | [MyMask AI](https://github.com/deepdrogo/mymask-ai), [Replika](https://github.com/deepdrogo/replika), [Lidaro AI](https://github.com/deepdrogo/lidaro-ai), [ZOI Talks](https://github.com/deepdrogo/zoi-talks), [RiderSwap](https://github.com/deepdrogo/riderswap-io), [VerifHub AI](https://github.com/deepdrogo/verifhub-ai), [Vadira](https://github.com/deepdrogo/vadira-net), [Skriper](https://github.com/deepdrogo/skriper-io) |
-
-> **Always free, no bundle needed:** [MyTasker](https://github.com/deepdrogo/mytasker) — one control center for life, business and time; no premium tier, no trial, no paywall ([mytasker.io](https://mytasker.io/)).
+| **Traffic** | <img src="assets/badges/discount-5.svg" alt="−5%"/> | Everything for traffic ops | [VerifHub AI](https://github.com/deepdrogo/verifhub-ai) |
+| **All In One** | <img src="assets/badges/discount-10.svg" alt="−10%"/> | The products listed in this bundle | [MyMask AI](https://github.com/deepdrogo/mymask-ai), [Replika](https://github.com/deepdrogo/replika), [ZOI Talks](https://github.com/deepdrogo/zoi-talks), [RiderSwap](https://github.com/deepdrogo/riderswap-io), [VerifHub AI](https://github.com/deepdrogo/verifhub-ai), [Vadira](https://github.com/deepdrogo/vadira-net), [Skriper](https://github.com/deepdrogo/skriper-io) |
 
 <div align="center">
 <br/>
@@ -207,49 +182,61 @@ See any service in action before you pay — our agent gets in touch and walks y
 
 <img src="assets/divider.svg" width="100%" height="4" alt=""/>
 
-## ♠ Pokerzor · A poker room built for the browser
+## Standalone projects
+
+<sub><b>18+</b> · Follow local law and each platform’s terms. Play responsibly.</sub>
+
+### Drogobet
+
+A browser-based game lobby with a searchable library, live poker tables and a player leaderboard.
 
 <div align="center">
 
-**No-limit Hold’em · Pot-limit Omaha · Tournaments · Pokerface**
-
-A dedicated poker platform with a searchable table lobby, tournament schedules,<br/>
-camera-enabled Pokerface tables and a community-focused interface.
-
-<a href="https://pokerzor.com/"><img src="assets/pokerzor/home.jpg" width="100%" alt="Pokerzor homepage with featured tables"/></a>
+<a href="https://drogoz.network/projects/#drogobet"><img src="assets/drogobet/home.jpg" width="100%" alt="Drogobet home page with featured games"/></a>
 
 </div>
 
 <table>
 <tr>
-<td valign="top" width="33%"><b>01 · Find your table</b><br/><br/><sub>Browse Hold’em and Omaha tables, compare stakes and buy-ins, and explore cash-game or Pokerface formats.</sub></td>
-<td valign="top" width="33%"><b>02 · Follow the action</b><br/><br/><sub>Tournament schedules, public live-stream listings, player rankings and community pages in one navigation.</sub></td>
-<td valign="top" width="33%"><b>03 · Faces at the table</b><br/><br/><sub>Pokerface is the platform’s camera-enabled poker format, presented alongside classic tables.</sub></td>
+<td width="50%"><a href="assets/drogobet/games.jpg"><img src="assets/drogobet/games.jpg" width="100%" alt="Drogobet game library"/></a></td>
+<td width="50%"><a href="assets/drogobet/leaderboard.jpg"><img src="assets/drogobet/leaderboard.jpg" width="100%" alt="Drogobet leaderboard"/></a></td>
 </tr>
+<tr><td align="center"><sub>Game library</sub></td><td align="center"><sub>Leaderboard</sub></td></tr>
 </table>
 
-### Current Pokerzor interface
+<div align="center">
+
+<b><a href="https://drogoz.network/projects/#drogobet">Project gallery</a></b> · <a href="https://drogobet.com/">Website</a>
+
+</div>
+
+<img src="assets/divider.svg" width="100%" height="4" alt=""/>
+
+### Pokerzor
+
+A browser-based poker room for Hold’em and Omaha. Its lobby shows open tables and tournament schedules.
+
+<div align="center">
+
+<a href="https://drogoz.network/projects/#pokerzor"><img src="assets/pokerzor/home.jpg" width="100%" alt="Pokerzor home page with featured tables"/></a>
+
+</div>
 
 <table>
 <tr>
-<td width="50%"><a href="assets/pokerzor/lobby.jpg"><img src="assets/pokerzor/lobby.jpg" width="100%" alt="Pokerzor public cash game lobby"/></a></td>
-<td width="50%"><a href="assets/pokerzor/tournaments.jpg"><img src="assets/pokerzor/tournaments.jpg" width="100%" alt="Pokerzor public tournament lobby"/></a></td>
+<td width="50%"><a href="assets/pokerzor/lobby.jpg"><img src="assets/pokerzor/lobby.jpg" width="100%" alt="Pokerzor table lobby"/></a></td>
+<td width="50%"><a href="assets/pokerzor/tournaments.jpg"><img src="assets/pokerzor/tournaments.jpg" width="100%" alt="Pokerzor tournaments"/></a></td>
 </tr>
-<tr><td align="center">Table lobby</td><td align="center">Tournaments</td></tr>
+<tr><td align="center"><sub>Table lobby</sub></td><td align="center"><sub>Tournaments</sub></td></tr>
 </table>
 
-<sub>Real public-site screenshots captured November 3, 2026. Displayed player counts, stakes, event dates and prize figures are time-specific UI content, not independently verified operating results or guaranteed returns. This is a product presentation, not a security or licensing certification.</sub>
-
 <div align="center">
-<br/>
-<b><a href="https://pokerzor.com/">Website</a></b> ·
-<a href="https://pokerzor.com/#lobby">Lobby</a> ·
-<a href="https://pokerzor.com/#tournaments">Tournaments</a>
-<br/><br/>
-<sub>18+ · Subject to local law and the platform’s terms. Play responsibly.</sub>
+
+<b><a href="https://drogoz.network/projects/#pokerzor">Project gallery</a></b> · <a href="https://pokerzor.com/">Website</a> · <a href="https://pokerzor.com/#lobby">Lobby</a> · <a href="https://pokerzor.com/#tournaments">Tournaments</a>
+
 </div>
 
-<br/>
+<sub>These screenshots show the interfaces at the time of capture. Player counts, rankings, tournament schedules and prize figures can change.</sub>
 
 <img src="assets/divider.svg" width="100%" height="4" alt=""/>
 
@@ -480,7 +467,7 @@ Version 1.3.11 limits the QBQ/BTC exchange to viewing earlier requests and cance
   <b>Made by <a href="https://drogoz.network">Drogoz Network</a></b><br/>
   <sub>One network — all your services · Premium SaaS Network</sub>
   <br/><br/>
-  <sub><a href="https://github.com/deepdrogo/mymask-ai">MyMask AI</a> · <a href="https://github.com/deepdrogo/replika">Replika</a> · <a href="https://github.com/deepdrogo/lidaro-ai">Lidaro AI</a> · <a href="https://github.com/deepdrogo/zoi-talks">ZOI Talks</a> · <a href="https://github.com/deepdrogo/riderswap-io">RiderSwap</a> · <a href="https://github.com/deepdrogo/verifhub-ai">VerifHub AI</a> · <a href="https://github.com/deepdrogo/vadira-net">Vadira</a> · <a href="https://github.com/deepdrogo/skriper-io">Skriper</a> · <a href="https://github.com/deepdrogo/mytasker">MyTasker</a> · <a href="https://github.com/deepdrogo/mamont-tech">Mamont</a> · <a href="https://github.com/deepdrogo/drogscan">DrogScan</a> · <a href="https://github.com/deepdrogo/drogopay-com">DrogoPay</a> · <a href="https://github.com/deepdrogo/safedesk-business">SafeDesk</a></sub>
+  <sub><a href="https://github.com/deepdrogo/mymask-ai">MyMask AI</a> · <a href="https://github.com/deepdrogo/replika">Replika</a> · <a href="https://github.com/deepdrogo/zoi-talks">ZOI Talks</a> · <a href="https://github.com/deepdrogo/riderswap-io">RiderSwap</a> · <a href="https://github.com/deepdrogo/verifhub-ai">VerifHub AI</a> · <a href="https://github.com/deepdrogo/vadira-net">Vadira</a> · <a href="https://github.com/deepdrogo/skriper-io">Skriper</a> · <a href="https://github.com/deepdrogo/drogscan">DrogScan</a> · <a href="https://github.com/deepdrogo/drogopay-com">DrogoPay</a> · <a href="https://github.com/deepdrogo/safedesk-business">SafeDesk</a></sub>
   <br/><br/>
   <sub>© 2026 Drogoz Network. All rights reserved. Provided strictly for lawful use — see the <a href="https://drogoz.network/legal/">Legal Center</a>.</sub>
 </div>
