@@ -28,7 +28,7 @@ Drogoz Network brings together tools for development, communications, payments, 
 
 <br/>
 
-<img src="assets/badges/link-11-selected-products.svg" alt="11 selected products"/> <img src="assets/badges/link-99-9-uptime.svg" alt="99.9% uptime"/> <img src="assets/badges/link-100-free-live-demo.svg" alt="Free live demonstration"/>
+<img src="assets/badges/link-12-selected-products.svg" alt="12 selected products"/> <img src="assets/badges/link-99-9-uptime.svg" alt="99.9% uptime"/> <img src="assets/badges/link-100-free-live-demo.svg" alt="Free live demonstration"/>
 
 <br/><br/>
 
@@ -46,7 +46,7 @@ Drogoz Network brings together tools for development, communications, payments, 
 
 ## 🗂️ Selected products
 
-<div align="center"><sub>Explore each product’s repository below. Check the <a href="https://drogoz.network/#services">live catalog</a> for current availability and service options.</sub></div>
+<div align="center"><sub>Explore product details, screenshots and repositories below. Check the <a href="https://drogoz.network/#services">live catalog</a> for current availability and service options.</sub></div>
 
 <br/>
 
@@ -83,12 +83,21 @@ Drogoz Network brings together tools for development, communications, payments, 
 <sub><a href="https://safedesk.business/">Business</a> · <a href="https://safedesk.org/">Clients</a> · <a href="https://safedesk.business/docs">Docs</a> · <a href="https://github.com/deepdrogo/safedesk-business">Repo</a></sub>
 </td>
 <td align="center" valign="top" width="33%">
+<a href="#pozza"><img src="assets/icons/pozza.png" width="80" alt="Pozza.ai"/></a><br/><br/>
+<a href="#pozza"><b>Pozza.ai</b></a><br/>
+<sub>Real-time voice effects and voice cloning with consent for Windows.<br/>Monthly licenses by device count<br/>Studio 10 · Team 30 · Unlimited<br/><a href="https://drogoz.network/login">Sign in for your individual rates</a></sub><br/><br/>
+<img src="assets/badges/ai.svg" alt="AI"/> <img src="assets/badges/new.svg" alt="New"/><br/><br/>
+<sub><a href="https://pozza.ai/">Website</a> · <a href="https://drogoz.network/services/pozza/">Details</a> · <a href="https://drogoz.network/media/presentations/Pozza-AI-Studio-Tour.pdf">PDF</a> · <a href="#pozza">Screenshots</a></sub>
+</td>
+<td align="center" valign="top" width="33%">
 <a href="https://github.com/deepdrogo/skriper-io"><img src="assets/icons/skriper-io.png" width="80" alt="Skriper"/></a><br/><br/>
 <a href="https://github.com/deepdrogo/skriper-io"><b>Skriper</b></a><br/>
 <sub>Browser-extension platform for support chat replacement, code injection, header & cookie handling, with a multi-agent CRM.</sub><br/><br/>
 <img src="assets/badges/utilities.svg" alt="Utilities"/> <img src="assets/badges/live.svg" alt="Live"/><br/><br/>
 <sub><a href="https://skriper.io/">Website</a> · <a href="https://drogoz.network/services/Skriper/">Details</a> · <a href="https://t.me/skriper_io">Telegram</a> · <a href="https://github.com/deepdrogo/skriper-io">Repo</a></sub>
 </td>
+</tr>
+<tr>
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/deepdrogo/vadira-net"><img src="assets/icons/vadira-net.png" width="80" alt="Vadira"/></a><br/><br/>
 <a href="https://github.com/deepdrogo/vadira-net"><b>Vadira</b></a><br/>
@@ -96,8 +105,6 @@ Drogoz Network brings together tools for development, communications, payments, 
 <img src="assets/badges/utilities.svg" alt="Utilities"/> <img src="assets/badges/live.svg" alt="Live"/><br/><br/>
 <sub><a href="https://vadira.net/">Website</a> · <a href="https://drogoz.network/services/vadira/">Details</a> · <a href="https://t.me/vadira_net">Telegram</a> · <a href="https://github.com/deepdrogo/vadira-net">Repo</a></sub>
 </td>
-</tr>
-<tr>
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/deepdrogo/riderswap-io"><img src="assets/icons/riderswap-io.png" width="80" alt="RiderSwap"/></a><br/><br/>
 <a href="https://github.com/deepdrogo/riderswap-io"><b>RiderSwap</b></a><br/>
@@ -112,6 +119,8 @@ Drogoz Network brings together tools for development, communications, payments, 
 <img src="assets/badges/verify.svg" alt="Verify"/> <img src="assets/badges/live.svg" alt="Live"/><br/><br/>
 <sub><a href="https://verifhub.ai/">Website</a> · <a href="https://drogoz.network/services/VerifHub/">Details</a> · <a href="https://github.com/deepdrogo/verifhub-ai">Repo</a></sub>
 </td>
+</tr>
+<tr>
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/deepdrogo/drogscan"><img src="assets/icons/drogscan.png" width="80" alt="DrogScan"/></a><br/><br/>
 <a href="https://github.com/deepdrogo/drogscan"><b>DrogScan</b></a><br/>
@@ -119,8 +128,6 @@ Drogoz Network brings together tools for development, communications, payments, 
 <img src="assets/badges/compliance.svg" alt="Compliance"/> <img src="assets/badges/new.svg" alt="New"/> <img src="assets/badges/standalone.svg" alt="Standalone product — own account and balance"/><br/><br/>
 <sub><a href="https://drogscan.com/">Website</a> · <a href="https://t.me/DrogScanBot">Telegram</a> · <a href="https://github.com/deepdrogo/drogscan">Repo</a></sub>
 </td>
-</tr>
-<tr>
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/deepdrogo/drogopay-com"><img src="assets/icons/drogopay.png" width="80" alt="DrogoPay"/></a><br/><br/>
 <a href="https://github.com/deepdrogo/drogopay-com"><b>DrogoPay</b></a><br/>
@@ -140,6 +147,42 @@ Drogoz Network brings together tools for development, communications, payments, 
 
 <br/>
 
+### Pozza
+
+Record a phrase and compare it with a voice you have permission to use. On Windows 10 or 11, you can apply **23 live effects**, filter out keyboard noise and send the result to a call through a virtual microphone.
+
+<div align="center">
+
+<b><a href="https://drogoz.network/presentation/#svc-pozza">View presentation</a></b> · <a href="https://drogoz.network/media/presentations/Pozza-AI-Studio-Tour.pdf">Download PDF</a> · <a href="https://pozza.ai/#listen">Hear samples</a> · <a href="https://pozza.ai/guide">User guide</a>
+
+</div>
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="assets/pozza/landing.jpg"><img src="assets/pozza/landing.jpg" width="100%" alt="Pozza.ai home page with original and converted audio samples"/></a><br/><b>Audio samples</b><br/><sub>Compare the same phrase before and after conversion.</sub></td>
+<td width="50%" valign="top"><a href="assets/pozza/studio.png"><img src="assets/pozza/studio.png" width="100%" alt="Pozza Voice studio with the Nova voice selected and effect controls on the right"/></a><br/><b>Voice studio</b><br/><sub>Choose a voice, then adjust pitch and tone as you speak.</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="assets/pozza/training.png"><img src="assets/pozza/training.png" width="100%" alt="Voice cloning screen with microphone and reference waveforms side by side"/></a><br/><b>Voice cloning</b><br/><sub>Pair your recording with an authorized reference.</sub></td>
+<td width="50%" valign="top"><a href="assets/pozza/live.png"><img src="assets/pozza/live.png" width="100%" alt="Live waveform, microphone selection and virtual microphone controls in Pozza"/></a><br/><b>Live audio</b><br/><sub>Check the sound in your headphones before joining a call.</sub></td>
+</tr>
+</table>
+
+<details>
+<summary><b>More screenshots</b> · Voice profiles, Showcase and Side mode</summary>
+<br/>
+<table>
+<tr>
+<td width="50%" valign="top"><a href="assets/pozza/profiles.png"><img src="assets/pozza/profiles.png" width="100%" alt="Voice profiles showing saved recordings for three microphones"/></a><br/><b>Voice profiles</b><br/><sub>Reuse a recording from your headset or desk microphone.</sub></td>
+<td width="50%" valign="top"><a href="assets/pozza/showcase.png"><img src="assets/pozza/showcase.png" width="100%" alt="Showcase voice cards with controls for matching and previewing samples"/></a><br/><b>Showcase</b><br/><sub>Try a studio voice with a phrase you recorded.</sub></td>
+</tr>
+</table>
+<div align="center">
+<a href="assets/pozza/compact.png"><img src="assets/pozza/compact.png" width="210" alt="Pozza in a narrow window with voice and microphone controls"/></a><br/>
+<sub><b>Side mode</b> keeps controls beside your call window.</sub>
+</div>
+</details>
+
 ### ⏳ Coming soon
 
 | Product | What it is | Status |
@@ -157,9 +200,9 @@ Drogoz Network brings together tools for development, communications, payments, 
 
 | Bundle | Discount | Best for | Included |
 |---|---|---|---|
-| **Utilities** | <img src="assets/badges/discount-2.svg" alt="−2%"/> | Core utility tools | [MyMask AI](https://github.com/deepdrogo/mymask-ai), [Replika](https://github.com/deepdrogo/replika), [Skriper](https://github.com/deepdrogo/skriper-io), [Vadira](https://github.com/deepdrogo/vadira-net), [RiderSwap](https://github.com/deepdrogo/riderswap-io) |
+| **Utilities** | <img src="assets/badges/discount-2.svg" alt="−2%"/> | Core utility tools | [MyMask AI](https://github.com/deepdrogo/mymask-ai), [ZOI Talks](https://github.com/deepdrogo/zoi-talks), [Replika](https://github.com/deepdrogo/replika), [SafeDesk](https://github.com/deepdrogo/safedesk-business), [Pozza.ai](#pozza), [Skriper](https://github.com/deepdrogo/skriper-io), [Vadira](https://github.com/deepdrogo/vadira-net), [RiderSwap](https://github.com/deepdrogo/riderswap-io), [DrogScan](https://github.com/deepdrogo/drogscan), [DrogoPay](https://github.com/deepdrogo/drogopay-com) |
 | **Traffic** | <img src="assets/badges/discount-5.svg" alt="−5%"/> | Everything for traffic ops | [VerifHub AI](https://github.com/deepdrogo/verifhub-ai) |
-| **All In One** | <img src="assets/badges/discount-10.svg" alt="−10%"/> | The products listed in this bundle | [MyMask AI](https://github.com/deepdrogo/mymask-ai), [ZOI Talks](https://github.com/deepdrogo/zoi-talks), [Replika](https://github.com/deepdrogo/replika), [Skriper](https://github.com/deepdrogo/skriper-io), [Vadira](https://github.com/deepdrogo/vadira-net), [RiderSwap](https://github.com/deepdrogo/riderswap-io), [VerifHub AI](https://github.com/deepdrogo/verifhub-ai) |
+| **All In One** | <img src="assets/badges/discount-10.svg" alt="−10%"/> | The products listed in this bundle | [MyMask AI](https://github.com/deepdrogo/mymask-ai), [ZOI Talks](https://github.com/deepdrogo/zoi-talks), [Replika](https://github.com/deepdrogo/replika), [Pozza.ai](#pozza), [Skriper](https://github.com/deepdrogo/skriper-io), [Vadira](https://github.com/deepdrogo/vadira-net), [Masting](https://github.com/deepdrogo/masting-ai), [VerifHub AI](https://github.com/deepdrogo/verifhub-ai), [RiderSwap](https://github.com/deepdrogo/riderswap-io), [HyperBlast AI](https://drogoz.network/services/HyperBlast/) |
 
 <div align="center">
 <br/>
@@ -467,7 +510,7 @@ Version 1.3.11 limits the QBQ/BTC exchange to viewing earlier requests and cance
   <b>Made by <a href="https://drogoz.network">Drogoz Network</a></b><br/>
   <sub>One network — all your services · Premium SaaS Network</sub>
   <br/><br/>
-  <sub><a href="https://github.com/deepdrogo/mymask-ai">MyMask AI</a> · <a href="https://github.com/deepdrogo/zoi-talks">ZOI Talks</a> · <a href="https://github.com/deepdrogo/replika">Replika</a> · <a href="https://github.com/deepdrogo/safedesk-business">SafeDesk</a> · <a href="https://github.com/deepdrogo/skriper-io">Skriper</a> · <a href="https://github.com/deepdrogo/vadira-net">Vadira</a> · <a href="https://github.com/deepdrogo/riderswap-io">RiderSwap</a> · <a href="https://github.com/deepdrogo/verifhub-ai">VerifHub AI</a> · <a href="https://github.com/deepdrogo/drogscan">DrogScan</a> · <a href="https://github.com/deepdrogo/drogopay-com">DrogoPay</a></sub>
+  <sub><a href="https://github.com/deepdrogo/mymask-ai">MyMask AI</a> · <a href="https://github.com/deepdrogo/zoi-talks">ZOI Talks</a> · <a href="https://github.com/deepdrogo/replika">Replika</a> · <a href="https://github.com/deepdrogo/safedesk-business">SafeDesk</a> · <a href="#pozza">Pozza.ai</a> · <a href="https://github.com/deepdrogo/skriper-io">Skriper</a> · <a href="https://github.com/deepdrogo/vadira-net">Vadira</a> · <a href="https://github.com/deepdrogo/riderswap-io">RiderSwap</a> · <a href="https://github.com/deepdrogo/verifhub-ai">VerifHub AI</a> · <a href="https://github.com/deepdrogo/drogscan">DrogScan</a> · <a href="https://github.com/deepdrogo/drogopay-com">DrogoPay</a></sub>
   <br/><br/>
   <sub>© 2026 Drogoz Network. All rights reserved. Provided strictly for lawful use — see the <a href="https://drogoz.network/legal/">Legal Center</a>.</sub>
 </div>
