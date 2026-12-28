@@ -431,16 +431,16 @@ Version 1.0.86 puts funding controls above the desktop order book and lists avai
 
 <div align="center">
 
-<a href="https://qubiqoin.com/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/supported/qubiqoin/readme-banner-light.png"><img src="assets/supported/qubiqoin/readme-banner-dark.png" width="100%" alt="QUBIQOIN (QBQ)"/></picture></a>
+<a href="https://qubiqoin.com/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/supported/qubiqoin/v1.3.18/hero-light.png"><img src="assets/supported/qubiqoin/v1.3.18/hero-dark.png" width="100%" alt="Redesigned QUBIQOIN homepage with the three-dimensional QBQ logo"/></picture></a>
 
 ### QUBIQOIN · Wallets and network tools
 
-QUBIQOIN records QBQ payments on a public ledger. Each spend requires two post-quantum signatures.<br/>
-Version 1.3.11 limits the QBQ/BTC exchange to viewing earlier requests and cancelling your own.
+The new map in QBQ 1.3.18 shows how many nodes the network observer has seen in each country.<br/>
+Explore it in the Windows wallet or switch between the map and globe on the web.
 
 <b><a href="https://qubiqoin.com/">Website</a></b> ·
 <a href="https://qubiqoin.org/download/">Wallets</a> ·
-<a href="https://github.com/qubiqoin/qubiqoin/releases/tag/v1.3.11">Release notes</a> ·
+<a href="https://github.com/qubiqoin/qubiqoin/releases/tag/v1.3.18">Release notes</a> ·
 <a href="https://qubiqoin.org/docs/">Documentation</a> ·
 <a href="https://github.com/qubiqoin/qubiqoin">Official source</a>
 
@@ -450,41 +450,73 @@ Version 1.3.11 limits the QBQ/BTC exchange to viewing earlier requests and cance
 <tr>
 <td width="50%" valign="top">
 <b>Windows wallet</b><br/><br/>
-<a href="https://raw.githubusercontent.com/qubiqoin/qubiqoin/657bc1b8d71fc11ca372a8d015ab409931911537201ba0c940dcd97311b931dc/docs/images/wallet-overview.png"><img src="assets/supported/qubiqoin/wallet-overview.png" width="100%" alt="Windows wallet with QBQ balances, recent payments and network status"/></a><br/>
-<sub>Check available funds, follow incoming payments and review recent activity.</sub>
+<a href="https://raw.githubusercontent.com/deepdrogo/deepdrogo/main/assets/supported/qubiqoin/v1.3.18/wallet.png"><img src="assets/supported/qubiqoin/v1.3.18/wallet.png" width="100%" alt="Windows wallet with a sample balance, recent activity and connected node count"/></a><br/>
+<sub>Check the balance, transaction history and node status in one window.</sub>
 </td>
 <td width="50%" valign="top">
-<b>Q-ID names</b><br/><br/>
-<a href="https://raw.githubusercontent.com/qubiqoin/qubiqoin/657bc1b8d71fc11ca372a8d015ab409931911537201ba0c940dcd97311b931dc/docs/images/wallet-q-id.png"><img src="assets/supported/qubiqoin/wallet-q-id.png" width="100%" alt="Q-ID name search and registered addresses in the desktop wallet"/></a><br/>
-<sub>Look up a readable name and check the payment address it points to.</sub>
+<b>Network map on Windows</b><br/><br/>
+<a href="https://raw.githubusercontent.com/deepdrogo/deepdrogo/main/assets/supported/qubiqoin/v1.3.18/desktop-map.png"><img src="assets/supported/qubiqoin/v1.3.18/desktop-map.png" width="100%" alt="Desktop map with a country search and a list of observed nodes by country"/></a><br/>
+<sub>Select a country to see how many nodes the network observer detected there.</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<b>Chrome · 1.3.11</b><br/><br/>
-<a href="https://raw.githubusercontent.com/qubiqoin/qubiqoin/657bc1b8d71fc11ca372a8d015ab409931911537201ba0c940dcd97311b931dc/docs/images/chrome-exchange-tab.png"><img src="assets/supported/qubiqoin/chrome-exchange-tab.png" width="100%" alt="Chrome extension showing the QBQ/BTC request archive with sample data"/></a><br/>
-<sub>Review your earlier requests in the extension. The archive no longer accepts new requests or matches.</sub>
+<b>Block explorer</b><br/><br/>
+<a href="https://raw.githubusercontent.com/deepdrogo/deepdrogo/main/assets/supported/qubiqoin/v1.3.18/explorer.png"><img src="assets/supported/qubiqoin/v1.3.18/explorer.png" width="100%" alt="QBQ Explorer overview with recent block statistics and a chart of mining activity"/></a><br/>
+<sub>Search by block, transaction or address and check recent network activity.</sub>
 </td>
+<td width="50%" valign="top">
+<b>Network globe</b><br/><br/>
+<a href="https://raw.githubusercontent.com/deepdrogo/deepdrogo/main/assets/supported/qubiqoin/v1.3.18/globe.png"><img src="assets/supported/qubiqoin/v1.3.18/globe.png" width="100%" alt="Dark three-dimensional globe with red markers at country centers"/></a><br/>
+<sub>Switch the web map to a globe to see where the network has active nodes.</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<b>Android wallet</b><br/><br/>
+<a href="https://raw.githubusercontent.com/deepdrogo/deepdrogo/main/assets/supported/qubiqoin/v1.3.18/android.png"><img src="assets/supported/qubiqoin/v1.3.18/android.png" width="100%" alt="Android payment menu, network fee options and wallet tools"/></a><br/>
+<sub>The Android app groups QR payments, fees and wallet settings into separate views.</sub>
+</td>
+<td width="50%" valign="top">
+<b>Chrome extension</b><br/><br/>
+<a href="https://raw.githubusercontent.com/deepdrogo/deepdrogo/main/assets/supported/qubiqoin/v1.3.18/chrome.png"><img src="assets/supported/qubiqoin/v1.3.18/chrome.png" width="100%" alt="Chrome extension showing node counts and the fee selector"/></a><br/>
+<sub>The extension shows network activity and a fee estimate before payment review.</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<b>Q-ID lookup</b><br/><br/>
+<a href="https://raw.githubusercontent.com/deepdrogo/deepdrogo/main/assets/supported/qubiqoin/v1.3.18/qid.png"><img src="assets/supported/qubiqoin/v1.3.18/qid.png" width="100%" alt="Search field for a Q-ID name on the QUBIQOIN website"/></a><br/>
+<sub>Check which payment address a name points to.</sub>
+</td>
+<td width="50%" valign="top">
+<b>Talks on mobile</b><br/><br/>
+<a href="https://raw.githubusercontent.com/deepdrogo/deepdrogo/main/assets/supported/qubiqoin/v1.3.18/talks.png"><img src="assets/supported/qubiqoin/v1.3.18/talks.png" width="100%" alt="Sample mobile conversation showing reactions, quoted replies and mentions"/></a><br/>
+<sub>Reply to a message, mention a participant or add a reaction in the public chat.</sub>
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <b>Mining dashboard</b><br/><br/>
-<a href="https://raw.githubusercontent.com/qubiqoin/qubiqoin/657bc1b8d71fc11ca372a8d015ab409931911537201ba0c940dcd97311b931dc/docs/images/wallet-mining.png"><img src="assets/supported/qubiqoin/wallet-mining.png" width="100%" alt="Desktop mining dashboard showing device selection and recent shares"/></a><br/>
-<sub>Choose a CPU or GPU and track the hash rate and recent shares.</sub>
+<a href="https://raw.githubusercontent.com/deepdrogo/deepdrogo/main/assets/supported/qubiqoin/v1.3.18/mining.png"><img src="assets/supported/qubiqoin/v1.3.18/mining.png" width="100%" alt="Mining controls with hardware settings and recent activity"/></a><br/>
+<sub>View device settings, hash rate and recent work on Windows.</sub>
+</td>
+<td width="50%" valign="top">
+<b>Split payments</b><br/><br/>
+<a href="https://raw.githubusercontent.com/deepdrogo/deepdrogo/main/assets/supported/qubiqoin/v1.3.18/split.png"><img src="assets/supported/qubiqoin/v1.3.18/split.png" width="100%" alt="Windows form for reviewing multiple recipients in a single payment"/></a><br/>
+<sub>The wallet lists each recipient alongside a combined total.</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<b>QUBIQOIN Talks</b><br/><br/>
-<a href="https://raw.githubusercontent.com/qubiqoin/qubiqoin/657bc1b8d71fc11ca372a8d015ab409931911537201ba0c940dcd97311b931dc/docs/images/site-talks.png"><img src="assets/supported/qubiqoin/site-talks.png" width="100%" alt="Sample public conversation and participant list in QUBIQOIN Talks"/></a><br/>
-<sub>Reply to a message or mention someone in the public conversation shared by Windows and the web.</sub>
+<b>Wallet downloads</b><br/><br/>
+<a href="https://raw.githubusercontent.com/deepdrogo/deepdrogo/main/assets/supported/qubiqoin/v1.3.18/portal.png"><img src="assets/supported/qubiqoin/v1.3.18/portal.png" width="100%" alt="Wallet download page showing the Windows and Android interfaces"/></a><br/>
+<sub>Compare the Windows, Android and Chrome wallets on the download site.</sub>
 </td>
 <td width="50%" valign="top">
-<b>Android · 1.3.5</b><br/><br/>
-<div align="center">
-<a href="https://raw.githubusercontent.com/qubiqoin/qubiqoin/657bc1b8d71fc11ca372a8d015ab409931911537201ba0c940dcd97311b931dc/integrations/android/screenshots/android-home.png"><img src="assets/supported/qubiqoin/android-home.png" width="31%" alt="Android wallet overview with wallet switcher"/></a>
-<a href="https://raw.githubusercontent.com/qubiqoin/qubiqoin/657bc1b8d71fc11ca372a8d015ab409931911537201ba0c940dcd97311b931dc/integrations/android/screenshots/android-source.png"><img src="assets/supported/qubiqoin/android-source.png" width="31%" alt="Selecting a payment source on Android"/></a>
-<a href="https://raw.githubusercontent.com/qubiqoin/qubiqoin/657bc1b8d71fc11ca372a8d015ab409931911537201ba0c940dcd97311b931dc/integrations/android/screenshots/android-network.png"><img src="assets/supported/qubiqoin/android-network.png" width="31%" alt="QUBIQOIN network globe on Android"/></a>
-</div>
-<sub>Switch wallets, label addresses and choose which address covers a payment and its fee.</sub>
+<b>Supply overview</b><br/><br/>
+<a href="https://raw.githubusercontent.com/deepdrogo/deepdrogo/main/assets/supported/qubiqoin/v1.3.18/distribution.png"><img src="assets/supported/qubiqoin/v1.3.18/distribution.png" width="100%" alt="Explorer distribution view with supply figures and reward information"/></a><br/>
+<sub>The explorer separates issued QBQ, burned fees and the remaining supply.</sub>
 </td>
 </tr>
 </table>
@@ -493,10 +525,10 @@ Version 1.3.11 limits the QBQ/BTC exchange to viewing earlier requests and cance
 
 <a href="https://drogoz.network/projects/#qubiqoin">Full gallery on Drogoz</a> ·
 <a href="https://qubiqoin.com/explorer/">Block explorer</a> ·
-<a href="https://qubiqoin.com/network/#map">DNA map</a> ·
+<a href="https://qubiqoin.com/network/#map">Network map</a> ·
 <a href="https://github.com/qubiqoin/qubiqoin/blob/main/SECURITY.md">Security</a>
 <br/><br/>
-<sub>Official screenshots include sample balances and test networks. QUBIQOIN reports internal reviews and no independent audit.</sub>
+<sub>Windows and Chrome 1.3.18 · Android 1.3.5. The screenshots include sample balances and test networks. Network statistics reflect the time of capture. QUBIQOIN reports internal reviews and no independent audit.</sub>
 </div>
 
 <br/>
