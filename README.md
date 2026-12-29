@@ -67,7 +67,7 @@ Drogoz Network brings together tools for development, communications, payments, 
 <sub><a href="https://zoitalks.com/">Website</a> · <a href="https://drogoz.network/services/zoi-dialer/">Details</a> · <a href="https://github.com/deepdrogo/zoi-talks">Repo</a></sub>
 </td>
 <td align="center" valign="top" width="33%">
-<a href="https://github.com/deepdrogo/replika"><img src="assets/icons/replika.png" width="80" alt="Replika"/></a><br/><br/>
+<a href="https://github.com/deepdrogo/replika"><img src="assets/icons/replika.png?v=27f19dc4e810" width="80" alt="Replika"/></a><br/><br/>
 <a href="https://github.com/deepdrogo/replika"><b>Replika</b></a><br/>
 <sub>Precision simulation platform with Windows, Chrome and manager builds, controlled from one panel.</sub><br/><br/>
 <img src="assets/badges/utilities.svg" alt="Utilities"/> <img src="assets/badges/live.svg" alt="Live"/><br/><br/>
