@@ -16,7 +16,7 @@
 
 <a href="https://drogoz.network/?movie=1"><img src="assets/drogoz-movie.png" width="100%" alt="Watch Drogoz Movie, a 1 minute 36 second tour of Drogoz Network"/></a>
 
-<sub>English MP4 &nbsp; · &nbsp; <a href="https://drogoz.network/media/cinema/drogoz-movie-wide-v1.mp4">Desktop 16∶9</a> &nbsp; · &nbsp; <a href="https://drogoz.network/media/cinema/drogoz-movie-vertical-v1.mp4">Mobile 9∶16</a></sub>
+<sub>English MP4 &nbsp; · &nbsp; <a href="https://drogoz.network/media/cinema/drogoz-movie-wide-v2.mp4">Desktop 16∶9</a> &nbsp; · &nbsp; <a href="https://drogoz.network/media/cinema/drogoz-movie-vertical-v2.mp4">Mobile 9∶16</a></sub>
 
 </div>
 
