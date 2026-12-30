@@ -12,7 +12,9 @@
 
 I founded [Drogoz Network](https://drogoz.network). My work spans **cryptography**, **cybersecurity**, **quantum computing**, **backend engineering** and **blockchain**.
 
-Drogoz Network brings together software for development, communications, payments, verification, remote access and business operations. Each subscription includes a dedicated manager and direct support.
+Drogoz Network brings together software for development, communications, payments, verification, remote access and business operations.
+
+<div align="center"><picture><source media="(max-width: 900px) and (prefers-color-scheme: light)" srcset="assets/orbit/benefits-mobile-light.webp"><source media="(max-width: 900px)" srcset="assets/orbit/benefits-mobile-dark.webp"><source media="(prefers-color-scheme: light)" srcset="assets/orbit/benefits-light.webp"><img src="assets/orbit/benefits-dark.webp" width="100%" alt="Protected access, a dedicated manager and clear monthly rates before you order."/></picture></div>
 
 ## Selected products
 
@@ -23,98 +25,74 @@ Drogoz Network brings together software for development, communications, payment
 <table>
 <tr>
 <td align="center" valign="top" width="50%">
-<br/><a href="https://github.com/deepdrogo/mymask-ai"><img src="assets/icons/mymask-ai.png" width="80" alt="MyMask AI"/></a><br/>
-<a href="https://github.com/deepdrogo/mymask-ai"><b>MyMask AI Studio 4.0</b></a><br/><br/>
-<img src="assets/badges/ai.svg" alt="AI"/> <img src="assets/badges/live.svg" alt="Live"/><br/>
+<a href="https://github.com/deepdrogo/mymask-ai"><picture><source media="(max-width: 900px) and (prefers-color-scheme: light)" srcset="assets/orbit/cards/mymask-ai-mobile-light.webp"><source media="(max-width: 900px)" srcset="assets/orbit/cards/mymask-ai-mobile-dark.webp"><source media="(prefers-color-scheme: light)" srcset="assets/orbit/cards/mymask-ai-light.webp"><img src="assets/orbit/cards/mymask-ai-dark.webp" width="100%" alt="MyMask AI Studio 4.0 · AI · Live"/></picture></a><br/>
 <sub>Real-time face swaps and a virtual camera for Windows.<br/>Monthly hours per computer<br/>Lite 5 · Premium 15 · Pro unlimited<br/><a href="https://drogoz.network/login">Sign in for your individual rates</a></sub><br/><br/>
-<sub><a href="https://mymask.ai/">Website</a> · <a href="https://drogoz.network/services/MyMask/">Details</a> · <a href="https://github.com/deepdrogo/mymask-ai/blob/main/assets/MyMask-AI-Studio-4-Overview.pdf">PDF</a> · <a href="https://github.com/deepdrogo/mymask-ai#screenshots">Screenshots</a> · <a href="https://github.com/deepdrogo/mymask-ai">Repo</a></sub><br/><br/>
+<a href="https://mymask.ai/">Website</a> · <a href="https://drogoz.network/services/MyMask/">Details</a> · <a href="https://github.com/deepdrogo/mymask-ai/blob/main/assets/MyMask-AI-Studio-4-Overview.pdf">PDF</a> · <a href="https://github.com/deepdrogo/mymask-ai#screenshots">Screenshots</a> · <a href="https://github.com/deepdrogo/mymask-ai">Repo</a><br/><br/>
 </td>
 <td align="center" valign="top" width="50%">
-<br/><a href="https://github.com/deepdrogo/zoi-talks"><img src="assets/icons/zoi-talks.png" width="80" alt="ZOI Talks"/></a><br/>
-<a href="https://github.com/deepdrogo/zoi-talks"><b>ZOI Talks</b></a><br/><br/>
-<img src="assets/badges/dialer.svg" alt="Dialer"/> <img src="assets/badges/live.svg" alt="Live"/><br/>
+<a href="https://github.com/deepdrogo/zoi-talks"><picture><source media="(max-width: 900px) and (prefers-color-scheme: light)" srcset="assets/orbit/cards/zoi-talks-mobile-light.webp"><source media="(max-width: 900px)" srcset="assets/orbit/cards/zoi-talks-mobile-dark.webp"><source media="(prefers-color-scheme: light)" srcset="assets/orbit/cards/zoi-talks-light.webp"><img src="assets/orbit/cards/zoi-talks-dark.webp" width="100%" alt="ZOI Talks · Dialer · Live"/></picture></a><br/>
 <sub>Browser dialer for teams that live on the phone — real calls from your own numbers, with built-in number protection.</sub><br/><br/>
-<sub><a href="https://zoitalks.com/">Website</a> · <a href="https://drogoz.network/services/zoi-dialer/">Details</a> · <a href="https://github.com/deepdrogo/zoi-talks">Repo</a></sub><br/><br/>
+<a href="https://zoitalks.com/">Website</a> · <a href="https://drogoz.network/services/zoi-dialer/">Details</a> · <a href="https://github.com/deepdrogo/zoi-talks">Repo</a><br/><br/>
 </td>
 </tr>
 <tr>
 <td align="center" valign="top" width="50%">
-<br/><a href="https://github.com/deepdrogo/replika"><img src="assets/icons/replika.png?v=27f19dc4e810" width="80" alt="Replika"/></a><br/>
-<a href="https://github.com/deepdrogo/replika"><b>Replika</b></a><br/><br/>
-<img src="assets/badges/utilities.svg" alt="Utilities"/> <img src="assets/badges/live.svg" alt="Live"/><br/>
+<a href="https://github.com/deepdrogo/replika"><picture><source media="(max-width: 900px) and (prefers-color-scheme: light)" srcset="assets/orbit/cards/replika-mobile-light.webp"><source media="(max-width: 900px)" srcset="assets/orbit/cards/replika-mobile-dark.webp"><source media="(prefers-color-scheme: light)" srcset="assets/orbit/cards/replika-light.webp"><img src="assets/orbit/cards/replika-dark.webp" width="100%" alt="Replika · Utilities · Live"/></picture></a><br/>
 <sub>Precision simulation platform with Windows, Chrome and manager builds, controlled from one panel.</sub><br/><br/>
-<sub><a href="https://replika.software/">Website</a> · <a href="https://drogoz.network/services/replika/">Details</a> · <a href="https://t.me/replika_pro">Telegram</a> · <a href="https://github.com/deepdrogo/replika">Repo</a></sub><br/><br/>
+<a href="https://replika.software/">Website</a> · <a href="https://drogoz.network/services/replika/">Details</a> · <a href="https://t.me/replika_pro">Telegram</a> · <a href="https://github.com/deepdrogo/replika">Repo</a><br/><br/>
 </td>
 <td align="center" valign="top" width="50%">
-<br/><a href="https://github.com/deepdrogo/safedesk-business"><img src="assets/icons/safedesk.png" width="80" alt="SafeDesk"/></a><br/>
-<a href="https://github.com/deepdrogo/safedesk-business"><b>SafeDesk</b></a><br/><br/>
-<img src="assets/badges/utilities.svg" alt="Utilities"/> <img src="assets/badges/new.svg" alt="New"/> <img src="assets/badges/standalone.svg" alt="Standalone product — own account and billing"/><br/>
-<sub>Remote access a security team will sign off on: HMAC-signed device events, agents with shown-once credentials, an IP restriction switch, crypto billing and an immutable audit ledger — with a free client for the people receiving help.</sub><br/><br/>
-<sub><a href="https://safedesk.business/">Business</a> · <a href="https://safedesk.org/">Clients</a> · <a href="https://safedesk.business/docs">Docs</a> · <a href="https://github.com/deepdrogo/safedesk-business">Repo</a></sub><br/><br/>
+<a href="https://github.com/deepdrogo/safedesk-business"><picture><source media="(max-width: 900px) and (prefers-color-scheme: light)" srcset="assets/orbit/cards/safedesk-mobile-light.webp"><source media="(max-width: 900px)" srcset="assets/orbit/cards/safedesk-mobile-dark.webp"><source media="(prefers-color-scheme: light)" srcset="assets/orbit/cards/safedesk-light.webp"><img src="assets/orbit/cards/safedesk-dark.webp" width="100%" alt="SafeDesk · Utilities · New · Standalone product — own account and billing"/></picture></a><br/>
+<sub>Standalone product — own account and billing</sub><br/><sub>Remote access a security team will sign off on: HMAC-signed device events, agents with shown-once credentials, an IP restriction switch, crypto billing and an immutable audit ledger — with a free client for the people receiving help.</sub><br/><br/>
+<a href="https://safedesk.business/">Business</a> · <a href="https://safedesk.org/">Clients</a> · <a href="https://safedesk.business/docs">Docs</a> · <a href="https://github.com/deepdrogo/safedesk-business">Repo</a><br/><br/>
 </td>
 </tr>
 <tr>
 <td align="center" valign="top" width="50%">
-<br/><a href="#pozza"><img src="assets/icons/pozza.png" width="80" alt="Pozza.ai"/></a><br/>
-<a href="#pozza"><b>Pozza.ai</b></a><br/><br/>
-<img src="assets/badges/ai.svg" alt="AI"/> <img src="assets/badges/new.svg" alt="New"/><br/>
+<a href="#pozza"><picture><source media="(max-width: 900px) and (prefers-color-scheme: light)" srcset="assets/orbit/cards/pozza-mobile-light.webp"><source media="(max-width: 900px)" srcset="assets/orbit/cards/pozza-mobile-dark.webp"><source media="(prefers-color-scheme: light)" srcset="assets/orbit/cards/pozza-light.webp"><img src="assets/orbit/cards/pozza-dark.webp" width="100%" alt="Pozza.ai · AI · New"/></picture></a><br/>
 <sub>Real-time voice effects and voice cloning with consent for Windows.<br/>Monthly licenses by device count<br/>Studio 10 · Team 30 · Unlimited<br/><a href="https://drogoz.network/login">Sign in for your individual rates</a></sub><br/><br/>
-<sub><a href="https://pozza.ai/">Website</a> · <a href="https://drogoz.network/services/pozza/">Details</a> · <a href="https://drogoz.network/media/presentations/Pozza-AI-Studio-Tour.pdf">PDF</a> · <a href="#pozza">Screenshots</a></sub><br/><br/>
+<a href="https://pozza.ai/">Website</a> · <a href="https://drogoz.network/services/pozza/">Details</a> · <a href="https://drogoz.network/media/presentations/Pozza-AI-Studio-Tour.pdf">PDF</a> · <a href="#pozza">Screenshots</a><br/><br/>
 </td>
 <td align="center" valign="top" width="50%">
-<br/><a href="https://github.com/deepdrogo/skriper-io"><img src="assets/icons/skriper-io.png" width="80" alt="Skriper"/></a><br/>
-<a href="https://github.com/deepdrogo/skriper-io"><b>Skriper</b></a><br/><br/>
-<img src="assets/badges/utilities.svg" alt="Utilities"/> <img src="assets/badges/live.svg" alt="Live"/><br/>
+<a href="https://github.com/deepdrogo/skriper-io"><picture><source media="(max-width: 900px) and (prefers-color-scheme: light)" srcset="assets/orbit/cards/skriper-io-mobile-light.webp"><source media="(max-width: 900px)" srcset="assets/orbit/cards/skriper-io-mobile-dark.webp"><source media="(prefers-color-scheme: light)" srcset="assets/orbit/cards/skriper-io-light.webp"><img src="assets/orbit/cards/skriper-io-dark.webp" width="100%" alt="Skriper · Utilities · Live"/></picture></a><br/>
 <sub>Browser-extension platform for support chat replacement, code injection, header & cookie handling, with a multi-agent CRM.</sub><br/><br/>
-<sub><a href="https://skriper.io/">Website</a> · <a href="https://drogoz.network/services/Skriper/">Details</a> · <a href="https://t.me/skriper_io">Telegram</a> · <a href="https://github.com/deepdrogo/skriper-io">Repo</a></sub><br/><br/>
+<a href="https://skriper.io/">Website</a> · <a href="https://drogoz.network/services/Skriper/">Details</a> · <a href="https://t.me/skriper_io">Telegram</a> · <a href="https://github.com/deepdrogo/skriper-io">Repo</a><br/><br/>
 </td>
 </tr>
 <tr>
 <td align="center" valign="top" width="50%">
-<br/><a href="https://github.com/deepdrogo/vadira-net"><img src="assets/icons/vadira-net.png" width="80" alt="Vadira"/></a><br/>
-<a href="https://github.com/deepdrogo/vadira-net"><b>Vadira</b></a><br/><br/>
-<img src="assets/badges/utilities.svg" alt="Utilities"/> <img src="assets/badges/live.svg" alt="Live"/><br/>
+<a href="https://github.com/deepdrogo/vadira-net"><picture><source media="(max-width: 900px) and (prefers-color-scheme: light)" srcset="assets/orbit/cards/vadira-net-mobile-light.webp"><source media="(max-width: 900px)" srcset="assets/orbit/cards/vadira-net-mobile-dark.webp"><source media="(prefers-color-scheme: light)" srcset="assets/orbit/cards/vadira-net-light.webp"><img src="assets/orbit/cards/vadira-net-dark.webp" width="100%" alt="Vadira · Utilities · Live"/></picture></a><br/>
 <sub>Non-custodial ERC-20 transaction platform with precision gas control and encrypted key management.</sub><br/><br/>
-<sub><a href="https://vadira.net/">Website</a> · <a href="https://drogoz.network/services/vadira/">Details</a> · <a href="https://t.me/vadira_net">Telegram</a> · <a href="https://github.com/deepdrogo/vadira-net">Repo</a></sub><br/><br/>
+<a href="https://vadira.net/">Website</a> · <a href="https://drogoz.network/services/vadira/">Details</a> · <a href="https://t.me/vadira_net">Telegram</a> · <a href="https://github.com/deepdrogo/vadira-net">Repo</a><br/><br/>
 </td>
 <td align="center" valign="top" width="50%">
-<br/><a href="https://github.com/deepdrogo/riderswap-io"><img src="assets/icons/riderswap-io.png" width="80" alt="RiderSwap"/></a><br/>
-<a href="https://github.com/deepdrogo/riderswap-io"><b>RiderSwap</b></a><br/><br/>
-<img src="assets/badges/utilities.svg" alt="Utilities"/> <img src="assets/badges/new.svg" alt="New"/><br/>
+<a href="https://github.com/deepdrogo/riderswap-io"><picture><source media="(max-width: 900px) and (prefers-color-scheme: light)" srcset="assets/orbit/cards/riderswap-io-mobile-light.webp"><source media="(max-width: 900px)" srcset="assets/orbit/cards/riderswap-io-mobile-dark.webp"><source media="(prefers-color-scheme: light)" srcset="assets/orbit/cards/riderswap-io-light.webp"><img src="assets/orbit/cards/riderswap-io-dark.webp" width="100%" alt="RiderSwap · Utilities · New"/></picture></a><br/>
 <sub>Non-custodial instant cryptocurrency exchange — hundreds of assets at live rates, no sign-up, no hidden spread.</sub><br/><br/>
-<sub><a href="https://riderswap.io/">Website</a> · <a href="https://drogoz.network/services/riderswap/">Details</a> · <a href="https://github.com/deepdrogo/riderswap-io">Repo</a></sub><br/><br/>
+<a href="https://riderswap.io/">Website</a> · <a href="https://drogoz.network/services/riderswap/">Details</a> · <a href="https://github.com/deepdrogo/riderswap-io">Repo</a><br/><br/>
 </td>
 </tr>
 <tr>
 <td align="center" valign="top" width="50%">
-<br/><a href="https://github.com/deepdrogo/verifhub-ai"><img src="assets/icons/verifhub-ai.png" width="80" alt="VerifHub AI"/></a><br/>
-<a href="https://github.com/deepdrogo/verifhub-ai"><b>VerifHub AI</b></a><br/><br/>
-<img src="assets/badges/verify.svg" alt="Verify"/> <img src="assets/badges/live.svg" alt="Live"/><br/>
+<a href="https://github.com/deepdrogo/verifhub-ai"><picture><source media="(max-width: 900px) and (prefers-color-scheme: light)" srcset="assets/orbit/cards/verifhub-ai-mobile-light.webp"><source media="(max-width: 900px)" srcset="assets/orbit/cards/verifhub-ai-mobile-dark.webp"><source media="(prefers-color-scheme: light)" srcset="assets/orbit/cards/verifhub-ai-light.webp"><img src="assets/orbit/cards/verifhub-ai-dark.webp" width="100%" alt="VerifHub AI · Verify · Live"/></picture></a><br/>
 <sub>Live SMTP email verification, live HLR carrier lookups and breach screening — 99.2% accuracy, 4,800 records a minute, 190+ countries, prepaid per record.</sub><br/><br/>
-<sub><a href="https://verifhub.ai/">Website</a> · <a href="https://drogoz.network/services/VerifHub/">Details</a> · <a href="https://github.com/deepdrogo/verifhub-ai">Repo</a></sub><br/><br/>
+<a href="https://verifhub.ai/">Website</a> · <a href="https://drogoz.network/services/VerifHub/">Details</a> · <a href="https://github.com/deepdrogo/verifhub-ai">Repo</a><br/><br/>
 </td>
 <td align="center" valign="top" width="50%">
-<br/><a href="https://github.com/deepdrogo/drogscan"><img src="assets/icons/drogscan.png" width="80" alt="DrogScan"/></a><br/>
-<a href="https://github.com/deepdrogo/drogscan"><b>DrogScan</b></a><br/><br/>
-<img src="assets/badges/compliance.svg" alt="Compliance"/> <img src="assets/badges/new.svg" alt="New"/> <img src="assets/badges/standalone.svg" alt="Standalone product — own account and balance"/><br/>
-<sub>Blockchain AML intelligence: wallet risk scoring, historical risk tracking, counterparty intelligence, relationship graphs and evidence-bound AI interpretation — across 16 networks, on the web and in Telegram.</sub><br/><br/>
-<sub><a href="https://drogscan.com/">Website</a> · <a href="https://t.me/DrogScanBot">Telegram</a> · <a href="https://github.com/deepdrogo/drogscan">Repo</a></sub><br/><br/>
+<a href="https://github.com/deepdrogo/drogscan"><picture><source media="(max-width: 900px) and (prefers-color-scheme: light)" srcset="assets/orbit/cards/drogscan-mobile-light.webp"><source media="(max-width: 900px)" srcset="assets/orbit/cards/drogscan-mobile-dark.webp"><source media="(prefers-color-scheme: light)" srcset="assets/orbit/cards/drogscan-light.webp"><img src="assets/orbit/cards/drogscan-dark.webp" width="100%" alt="DrogScan · Compliance · New · Standalone product — own account and balance"/></picture></a><br/>
+<sub>Standalone product — own account and balance</sub><br/><sub>Blockchain AML intelligence: wallet risk scoring, historical risk tracking, counterparty intelligence, relationship graphs and evidence-bound AI interpretation — across 16 networks, on the web and in Telegram.</sub><br/><br/>
+<a href="https://drogscan.com/">Website</a> · <a href="https://t.me/DrogScanBot">Telegram</a> · <a href="https://github.com/deepdrogo/drogscan">Repo</a><br/><br/>
 </td>
 </tr>
 <tr>
 <td align="center" valign="top" width="50%">
-<br/><a href="https://github.com/deepdrogo/drogopay-com"><img src="assets/icons/drogopay.png" width="80" alt="DrogoPay"/></a><br/>
-<a href="https://github.com/deepdrogo/drogopay-com"><b>DrogoPay</b></a><br/><br/>
-<img src="assets/badges/payments.svg" alt="Payments"/> <img src="assets/badges/live.svg" alt="Live"/><br/>
+<a href="https://github.com/deepdrogo/drogopay-com"><picture><source media="(max-width: 900px) and (prefers-color-scheme: light)" srcset="assets/orbit/cards/drogopay-mobile-light.webp"><source media="(max-width: 900px)" srcset="assets/orbit/cards/drogopay-mobile-dark.webp"><source media="(prefers-color-scheme: light)" srcset="assets/orbit/cards/drogopay-light.webp"><img src="assets/orbit/cards/drogopay-dark.webp" width="100%" alt="DrogoPay · Payments · Live"/></picture></a><br/>
 <sub>Real-time crypto payment infrastructure — hosted checkout, address-first detection, honest handling of wrong amounts, signed API and live settlement.</sub><br/><br/>
-<sub><a href="https://drogopay.com/">Website</a> · <a href="https://drogopay.com/guide">Guide</a> · <a href="https://github.com/deepdrogo/drogopay-com">Repo</a></sub><br/><br/>
+<a href="https://drogopay.com/">Website</a> · <a href="https://drogopay.com/guide">Guide</a> · <a href="https://github.com/deepdrogo/drogopay-com">Repo</a><br/><br/>
 </td>
 <td align="center" valign="top" width="50%">
-<br/><a href="https://github.com/deepdrogo/masting-ai"><img src="assets/icons/masting.png" width="80" alt="Masting"/></a><br/>
-<a href="https://github.com/deepdrogo/masting-ai"><b>Masting</b></a><br/><br/>
-<img src="assets/badges/mail.svg" alt="Mail"/> <img src="assets/badges/new.svg" alt="New"/><br/>
+<a href="https://github.com/deepdrogo/masting-ai"><picture><source media="(max-width: 900px) and (prefers-color-scheme: light)" srcset="assets/orbit/cards/masting-mobile-light.webp"><source media="(max-width: 900px)" srcset="assets/orbit/cards/masting-mobile-dark.webp"><source media="(prefers-color-scheme: light)" srcset="assets/orbit/cards/masting-light.webp"><img src="assets/orbit/cards/masting-dark.webp" width="100%" alt="Masting · Mail · New"/></picture></a><br/>
 <sub>Corporate email for teams — professional mailboxes, company supervision, approved-network access and managed domains.<br/>$999/company/month after a 14-day subscription trial; three-domain combos are $399/month, including during the trial. Not bulk-email marketing.</sub><br/><br/>
-<sub><a href="https://masting.ai/">Website</a> · <a href="https://masting.ai/pricing">Pricing</a> · <a href="https://t.me/drogoz">Telegram</a> · <a href="https://github.com/deepdrogo/masting-ai">Repo</a></sub><br/><br/>
+<a href="https://masting.ai/">Website</a> · <a href="https://masting.ai/pricing">Pricing</a> · <a href="https://t.me/drogoz">Telegram</a> · <a href="https://github.com/deepdrogo/masting-ai">Repo</a><br/><br/>
 </td>
 </tr>
 </table>
