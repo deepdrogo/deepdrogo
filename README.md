@@ -6,13 +6,19 @@
 <a href="https://t.me/drogoz"><img src="assets/badges/link-telegram-drogoz.svg" alt="Telegram"/></a>
 <a href="mailto:hello@drogoz.network"><img src="assets/badges/link-email-hello-drogoz-network.svg" alt="Email"/></a>
 <a href="https://drogoz.network"><img src="assets/badges/link-premium-saas-network.svg" alt="Premium SaaS Network"/></a>
-<img src="https://komarev.com/ghpvc/?username=deepdrogo&amp;color=414141&amp;style=for-the-badge&amp;label=PROFILE%20VIEWS" alt="Profile views"/>
+<img src="https://komarev.com/ghpvc/?username=deepdrogo&amp;color=444b58&amp;style=for-the-badge&amp;label=PROFILE%20VIEWS" alt="Profile views"/>
 
 </div>
 
 <br/>
 
-<img src="assets/divider.svg" width="100%" height="4" alt=""/>
+<div align="center">
+
+<a href="https://drogoz.network/?movie=1"><img src="assets/drogoz-movie.png" width="100%" alt="Watch Drogoz Movie, a 1 minute 36 second tour of Drogoz Network"/></a>
+
+<sub>English MP4 &nbsp; · &nbsp; <a href="https://drogoz.network/media/cinema/drogoz-movie-wide-v1.mp4">Desktop 16∶9</a> &nbsp; · &nbsp; <a href="https://drogoz.network/media/cinema/drogoz-movie-vertical-v1.mp4">Mobile 9∶16</a></sub>
+
+</div>
 
 <div align="center">
 
@@ -305,8 +311,8 @@ A browser-based poker room for Hold’em and Omaha. Its lobby shows open tables 
 
 <div align="center">
 
-<img src="https://github-readme-stats-one-bice.vercel.app/api?username=deepdrogo&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=000000&title_color=f5f5f5&text_color=e5e5e5&icon_color=c9c9c9&border_color=1f1f1f" height="170" alt="GitHub stats"/>
-<img src="https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=deepdrogo&layout=compact&langs_count=8&hide_border=true&bg_color=000000&title_color=f5f5f5&text_color=e5e5e5&icon_color=c9c9c9&border_color=1f1f1f" height="170" alt="Top languages"/>
+<img src="https://github-readme-stats-one-bice.vercel.app/api?username=deepdrogo&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=090b0f&title_color=f6f8fd&text_color=e0e4ed&icon_color=bdc5d5&border_color=242933" height="170" alt="GitHub stats"/>
+<img src="https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=deepdrogo&layout=compact&langs_count=8&hide_border=true&bg_color=090b0f&title_color=f6f8fd&text_color=e0e4ed&icon_color=bdc5d5&border_color=242933" height="170" alt="Top languages"/>
 
 <br/>
 
