@@ -139,12 +139,20 @@ Preview a face swap before a call or recording. **Studio** processes video on yo
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="assets/mymask/homepage-desktop.webp"><img src="assets/mymask/homepage-desktop.webp" width="100%" alt="Studio for Windows · Use your own NVIDIA GPU."/></a><br/><b>Studio for Windows</b><br/>Use your own NVIDIA GPU.</td>
-<td width="50%" valign="top"><a href="assets/mymask/cloud-gpu.webp"><img src="assets/mymask/cloud-gpu.webp" width="100%" alt="MyMask Cloud · See how the hosted GPU processes a frame."/></a><br/><b>MyMask Cloud</b><br/>See how the hosted GPU processes a frame.</td>
+<td width="50%" valign="middle" align="center"><a href="assets/mymask/homepage-desktop.webp"><img src="assets/mymask/homepage-desktop.webp" width="100%" alt="Studio for Windows · Use your own NVIDIA GPU."/></a></td>
+<td width="50%" valign="middle" align="center"><a href="assets/mymask/cloud-gpu.webp"><img src="assets/mymask/cloud-gpu.webp" width="100%" alt="MyMask Cloud · See how the hosted GPU processes a frame."/></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="assets/mymask/demo-swap.webp"><img src="assets/mymask/demo-swap.webp" width="100%" alt="Interactive demo · Compare the original and the preview."/></a><br/><b>Interactive demo</b><br/>Compare the original and the preview.</td>
-<td width="50%" valign="top"><a href="assets/mymask/academy-desktop.webp"><img src="assets/mymask/academy-desktop.webp" width="100%" alt="MyMask Academy · Follow the video lessons in English."/></a><br/><b>MyMask Academy</b><br/>Follow the video lessons in English.</td>
+<td width="50%" valign="top" align="left"><b>Studio for Windows</b><br/>Use your own NVIDIA GPU.</td>
+<td width="50%" valign="top" align="left"><b>MyMask Cloud</b><br/>See how the hosted GPU processes a frame.</td>
+</tr>
+<tr>
+<td width="50%" valign="middle" align="center"><a href="assets/mymask/demo-swap.webp"><img src="assets/mymask/demo-swap.webp" width="100%" alt="Interactive demo · Compare the original and the preview."/></a></td>
+<td width="50%" valign="middle" align="center"><a href="assets/mymask/academy-desktop.webp"><img src="assets/mymask/academy-desktop.webp" width="100%" alt="MyMask Academy · Follow the video lessons in English."/></a></td>
+</tr>
+<tr>
+<td width="50%" valign="top" align="left"><b>Interactive demo</b><br/>Compare the original and the preview.</td>
+<td width="50%" valign="top" align="left"><b>MyMask Academy</b><br/>Follow the video lessons in English.</td>
 </tr>
 </table>
 
