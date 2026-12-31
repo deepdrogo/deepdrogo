@@ -270,21 +270,45 @@ A browser-based game lobby with a searchable library, live poker tables and a pl
 
 ### Pokerzor
 
-A browser-based poker room for Hold’em and Omaha. Its lobby shows open tables and tournament schedules.
+Pokerzor’s browser lobby shows Hold’em and Omaha tables as cards or a list. The practice table sits alongside the cash lobby on desktop and stacks below the main banner on mobile.
 
-<div align="center">
-
-<a href="https://drogoz.network/projects/#pokerzor"><img src="assets/pokerzor/home.jpg" width="100%" alt="Pokerzor home page with featured tables"/></a>
-
-</div>
+<a href="assets/pokerzor/home.webp"><img src="assets/pokerzor/home.webp" width="100%" alt="Pokerzor · Hold’em and Omaha homepage with a practice table and cash lobby"/></a>
 
 <table>
 <tr>
-<td width="50%"><a href="assets/pokerzor/lobby.jpg"><img src="assets/pokerzor/lobby.jpg" width="100%" alt="Pokerzor table lobby"/></a></td>
-<td width="50%"><a href="assets/pokerzor/tournaments.jpg"><img src="assets/pokerzor/tournaments.jpg" width="100%" alt="Pokerzor tournaments"/></a></td>
+<td width="50%" align="center" valign="middle"><a href="assets/pokerzor/lobby.webp"><img src="assets/pokerzor/lobby.webp" width="100%" alt="Pokerzor · Card view of the cash lobby with search, stakes and seats"/></a></td>
+<td width="50%" align="center" valign="middle"><a href="assets/pokerzor/games.webp"><img src="assets/pokerzor/games.webp" width="100%" alt="Pokerzor · Hold’em, Omaha, tournaments and the Pokerface video table preview"/></a></td>
 </tr>
-<tr><td align="center"><sub>Table lobby</sub></td><td align="center"><sub>Tournaments</sub></td></tr>
+<tr><td align="center"><sub>Lobby cards</sub></td><td align="center"><sub>Game formats and video tables</sub></td></tr>
 </table>
+
+<details>
+<summary><b>More Pokerzor screenshots · desktop and mobile</b></summary>
+
+<table>
+<tr>
+<td width="50%" align="center" valign="middle"><a href="assets/pokerzor/tables.webp"><img src="assets/pokerzor/tables.webp" width="100%" alt="Pokerzor · List view of cash tables with stakes and seat availability"/></a></td>
+<td width="50%" align="center" valign="middle"><a href="assets/pokerzor/rules.webp"><img src="assets/pokerzor/rules.webp" width="100%" alt="Pokerzor · House rules and illustrated poker hand rankings"/></a></td>
+</tr>
+<tr><td align="center"><sub>Table list</sub></td><td align="center"><sub>Rules and hand rankings</sub></td></tr>
+<tr>
+<td width="50%" align="center" valign="middle"><a href="assets/pokerzor/characters.webp"><img src="assets/pokerzor/characters.webp" width="100%" alt="Pokerzor · Character collections and player rings"/></a></td>
+<td width="50%" align="center" valign="middle"><a href="assets/pokerzor/market.webp"><img src="assets/pokerzor/market.webp" width="100%" alt="Pokerzor · Ape Market avatar gallery and filters"/></a></td>
+</tr>
+<tr><td align="center"><sub>Character collections</sub></td><td align="center"><sub>Avatar gallery</sub></td></tr>
+<tr>
+<td width="50%" align="center" valign="middle"><a href="assets/pokerzor/trust.webp"><img src="assets/pokerzor/trust.webp" width="100%" alt="Pokerzor · Fair play and responsible gaming information"/></a></td>
+<td width="50%" align="center" valign="middle"><a href="assets/pokerzor/apps.webp"><img src="assets/pokerzor/apps.webp" width="100%" alt="Pokerzor · Windows application and setup overview"/></a></td>
+</tr>
+<tr><td align="center"><sub>Fair play</sub></td><td align="center"><sub>Windows app</sub></td></tr>
+<tr>
+<td width="50%" align="center" valign="middle"><a href="assets/pokerzor/m-home.webp"><img src="assets/pokerzor/m-home.webp" width="100%" alt="Pokerzor · Phone layout with the practice table below the banner"/></a></td>
+<td width="50%" align="center" valign="middle"><a href="assets/pokerzor/m-lobby.webp"><img src="assets/pokerzor/m-lobby.webp" width="100%" alt="Pokerzor · Phone layout of the cash lobby and table filters"/></a></td>
+</tr>
+<tr><td align="center"><sub>Mobile home</sub></td><td align="center"><sub>Mobile lobby</sub></td></tr>
+</table>
+
+</details>
 
 <div align="center">
 
