@@ -244,21 +244,45 @@ See any service in action before you pay — our agent gets in touch and walks y
 
 ### Drogobet
 
-A browser-based game lobby with a searchable library, live poker tables and a player leaderboard.
+Drogobet groups its game library by studio. The poker lobby lists cash tables and tournaments, while the mobile layout moves the main navigation to the bottom of the screen.
 
-<div align="center">
-
-<a href="https://drogoz.network/projects/#drogobet"><img src="assets/drogobet/home.jpg" width="100%" alt="Drogobet home page with featured games"/></a>
-
-</div>
+<a href="assets/drogobet/home.webp"><img src="assets/drogobet/home.webp" width="100%" alt="Drogobet · Desktop homepage with the game search and category sidebar"/></a>
 
 <table>
 <tr>
-<td width="50%"><a href="assets/drogobet/games.jpg"><img src="assets/drogobet/games.jpg" width="100%" alt="Drogobet game library"/></a></td>
-<td width="50%"><a href="assets/drogobet/leaderboard.jpg"><img src="assets/drogobet/leaderboard.jpg" width="100%" alt="Drogobet leaderboard"/></a></td>
+<td width="50%" align="center" valign="middle"><a href="assets/drogobet/games.webp"><img src="assets/drogobet/games.webp" width="100%" alt="Drogobet · Game lobby with search, studio filters and featured games"/></a></td>
+<td width="50%" align="center" valign="middle"><a href="assets/drogobet/poker.webp"><img src="assets/drogobet/poker.webp" width="100%" alt="Drogobet · Poker lobby with cash tables and tournament navigation"/></a></td>
 </tr>
-<tr><td align="center"><sub>Game library</sub></td><td align="center"><sub>Leaderboard</sub></td></tr>
+<tr><td align="center"><sub>Game library</sub></td><td align="center"><sub>Poker lobby</sub></td></tr>
 </table>
+
+<details>
+<summary><b>More Drogobet screenshots · desktop and mobile</b></summary>
+
+<table>
+<tr>
+<td width="50%" align="center" valign="middle"><a href="assets/drogobet/directory.webp"><img src="assets/drogobet/directory.webp" width="100%" alt="Drogobet · Category tiles for slots, poker, jackpot and leaderboard"/></a></td>
+<td width="50%" align="center" valign="middle"><a href="assets/drogobet/jackpot.webp"><img src="assets/drogobet/jackpot.webp" width="100%" alt="Drogobet · Weekly jackpot overview and countdown"/></a></td>
+</tr>
+<tr><td align="center"><sub>Game categories</sub></td><td align="center"><sub>Weekly jackpot</sub></td></tr>
+<tr>
+<td width="50%" align="center" valign="middle"><a href="assets/drogobet/tables.webp"><img src="assets/drogobet/tables.webp" width="100%" alt="Drogobet · Cash table filters for format, stakes and table size"/></a></td>
+<td width="50%" align="center" valign="middle"><a href="assets/drogobet/tournaments.webp"><img src="assets/drogobet/tournaments.webp" width="100%" alt="Drogobet · Tournament list with formats, buy-ins and starting stacks"/></a></td>
+</tr>
+<tr><td align="center"><sub>Cash tables</sub></td><td align="center"><sub>Tournament schedule</sub></td></tr>
+<tr>
+<td width="50%" align="center" valign="middle"><a href="assets/drogobet/pgsoft.webp"><img src="assets/drogobet/pgsoft.webp" width="100%" alt="Drogobet · Game catalog filtered to PG Soft"/></a></td>
+<td width="50%" align="center" valign="middle"><a href="assets/drogobet/amatic.webp"><img src="assets/drogobet/amatic.webp" width="100%" alt="Drogobet · Game catalog filtered to Amatic"/></a></td>
+</tr>
+<tr><td align="center"><sub>PG Soft games</sub></td><td align="center"><sub>Amatic games</sub></td></tr>
+<tr>
+<td width="50%" align="center" valign="middle"><a href="assets/drogobet/m-home.webp"><img src="assets/drogobet/m-home.webp" width="100%" alt="Drogobet · Phone layout with search and bottom navigation"/></a></td>
+<td width="50%" align="center" valign="middle"><a href="assets/drogobet/m-poker.webp"><img src="assets/drogobet/m-poker.webp" width="100%" alt="Drogobet · Poker overview with the mobile navigation bar"/></a></td>
+</tr>
+<tr><td align="center"><sub>Mobile home</sub></td><td align="center"><sub>Mobile poker lobby</sub></td></tr>
+</table>
+
+</details>
 
 <div align="center">
 
