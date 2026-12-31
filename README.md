@@ -23,8 +23,8 @@ Browse the [live catalog](https://drogoz.network/#services) for current availabi
 <table>
 <tr>
 <td width="50%" valign="top" align="left">
-<a href="https://github.com/deepdrogo/mymask-ai"><picture><source media="(max-width: 900px) and (prefers-color-scheme: light)" srcset="assets/orbit/cards/mymask-ai-mobile-light.webp"><source media="(max-width: 900px)" srcset="assets/orbit/cards/mymask-ai-mobile-dark.webp"><source media="(prefers-color-scheme: light)" srcset="assets/orbit/cards/mymask-ai-light.webp"><img src="assets/orbit/cards/mymask-ai-dark.webp" width="100%" alt="MyMask AI Studio 4.0 · AI · Live"/></picture></a>
-<p>Preview real-time face swaps and use a virtual camera in Windows video calls.</p>
+<a href="https://github.com/deepdrogo/mymask-ai"><picture><source media="(max-width: 900px) and (prefers-color-scheme: light)" srcset="assets/orbit/cards/mymask-ai-mobile-light.webp"><source media="(max-width: 900px)" srcset="assets/orbit/cards/mymask-ai-mobile-dark.webp"><source media="(prefers-color-scheme: light)" srcset="assets/orbit/cards/mymask-ai-light.webp"><img src="assets/orbit/cards/mymask-ai-dark.webp" width="100%" alt="MyMask AI · AI · Live"/></picture></a>
+<p>Run live face swaps on your NVIDIA GPU with Studio or use MyMask Cloud.</p>
 </td>
 <td width="50%" valign="top" align="left">
 <a href="https://github.com/deepdrogo/zoi-talks"><picture><source media="(max-width: 900px) and (prefers-color-scheme: light)" srcset="assets/orbit/cards/zoi-talks-mobile-light.webp"><source media="(max-width: 900px)" srcset="assets/orbit/cards/zoi-talks-mobile-dark.webp"><source media="(prefers-color-scheme: light)" srcset="assets/orbit/cards/zoi-talks-light.webp"><img src="assets/orbit/cards/zoi-talks-dark.webp" width="100%" alt="ZOI Talks · Dialer · Live"/></picture></a>
@@ -32,7 +32,7 @@ Browse the [live catalog](https://drogoz.network/#services) for current availabi
 </td>
 </tr>
 <tr>
-<td width="50%" align="center" valign="middle"><a href="https://mymask.ai/"><picture><source media="(min-width: 1070px) and (max-width: 1204px), (min-width: 724px) and (max-width: 767px)" srcset="assets/orbit/actions/website-mid.svg"><source media="(min-width: 574px) and (max-width: 1069px)" srcset="assets/orbit/actions/website-stack.svg"><img src="assets/orbit/actions/website.svg" alt="MyMask AI Studio 4.0 — Website"/></picture></a> <a href="https://drogoz.network/services/MyMask/"><picture><source media="(min-width: 1070px) and (max-width: 1204px), (min-width: 724px) and (max-width: 767px)" srcset="assets/orbit/actions/details-mid.svg"><source media="(min-width: 574px) and (max-width: 1069px)" srcset="assets/orbit/actions/details-stack.svg"><img src="assets/orbit/actions/details.svg" alt="MyMask AI Studio 4.0 — Details"/></picture></a> <a href="https://github.com/deepdrogo/mymask-ai"><picture><source media="(min-width: 1070px) and (max-width: 1204px), (min-width: 724px) and (max-width: 767px)" srcset="assets/orbit/actions/github-mid.svg"><source media="(min-width: 574px) and (max-width: 1069px)" srcset="assets/orbit/actions/github-stack.svg"><img src="assets/orbit/actions/github.svg" alt="MyMask AI Studio 4.0 — GitHub"/></picture></a></td>
+<td width="50%" align="center" valign="middle"><a href="https://mymask.ai/"><picture><source media="(min-width: 1070px) and (max-width: 1204px), (min-width: 724px) and (max-width: 767px)" srcset="assets/orbit/actions/website-mid.svg"><source media="(min-width: 574px) and (max-width: 1069px)" srcset="assets/orbit/actions/website-stack.svg"><img src="assets/orbit/actions/website.svg" alt="MyMask AI — Website"/></picture></a> <a href="https://drogoz.network/services/MyMask/"><picture><source media="(min-width: 1070px) and (max-width: 1204px), (min-width: 724px) and (max-width: 767px)" srcset="assets/orbit/actions/details-mid.svg"><source media="(min-width: 574px) and (max-width: 1069px)" srcset="assets/orbit/actions/details-stack.svg"><img src="assets/orbit/actions/details.svg" alt="MyMask AI — Details"/></picture></a> <a href="https://github.com/deepdrogo/mymask-ai"><picture><source media="(min-width: 1070px) and (max-width: 1204px), (min-width: 724px) and (max-width: 767px)" srcset="assets/orbit/actions/github-mid.svg"><source media="(min-width: 574px) and (max-width: 1069px)" srcset="assets/orbit/actions/github-stack.svg"><img src="assets/orbit/actions/github.svg" alt="MyMask AI — GitHub"/></picture></a></td>
 <td width="50%" align="center" valign="middle"><a href="https://zoitalks.com/"><picture><source media="(min-width: 1070px) and (max-width: 1204px), (min-width: 724px) and (max-width: 767px)" srcset="assets/orbit/actions/website-mid.svg"><source media="(min-width: 574px) and (max-width: 1069px)" srcset="assets/orbit/actions/website-stack.svg"><img src="assets/orbit/actions/website.svg" alt="ZOI Talks — Website"/></picture></a> <a href="https://drogoz.network/services/zoi-dialer/"><picture><source media="(min-width: 1070px) and (max-width: 1204px), (min-width: 724px) and (max-width: 767px)" srcset="assets/orbit/actions/details-mid.svg"><source media="(min-width: 574px) and (max-width: 1069px)" srcset="assets/orbit/actions/details-stack.svg"><img src="assets/orbit/actions/details.svg" alt="ZOI Talks — Details"/></picture></a> <a href="https://github.com/deepdrogo/zoi-talks"><picture><source media="(min-width: 1070px) and (max-width: 1204px), (min-width: 724px) and (max-width: 767px)" srcset="assets/orbit/actions/github-mid.svg"><source media="(min-width: 574px) and (max-width: 1069px)" srcset="assets/orbit/actions/github-stack.svg"><img src="assets/orbit/actions/github.svg" alt="ZOI Talks — GitHub"/></picture></a></td>
 </tr>
 <tr>
@@ -110,7 +110,7 @@ Browse the [live catalog](https://drogoz.network/#services) for current availabi
 <details>
 <summary><b>Product notes, plans and additional links</b></summary>
 
-<p><b>MyMask AI Studio 4.0</b><br/>Real-time face swaps and a virtual camera for Windows.<br/>Monthly hours per computer<br/>Lite 5 · Premium 15 · Pro unlimited<br/><a href="https://drogoz.network/login">Sign in for your individual rates</a><br/><a href="https://mymask.ai/">Website</a> · <a href="https://drogoz.network/services/MyMask/">Details</a> · <a href="https://github.com/deepdrogo/mymask-ai/blob/main/assets/MyMask-AI-Studio-4-Overview.pdf">PDF</a> · <a href="https://github.com/deepdrogo/mymask-ai#screenshots">Screenshots</a> · <a href="https://github.com/deepdrogo/mymask-ai">Repo</a></p>
+<p><b>MyMask AI</b><br/>Studio works on your NVIDIA GPU. Cloud uses a hosted GPU.<br/>Studio Lite includes 5 hours per month, Premium includes 15 and Pro offers unlimited time. Studio Multi covers unlimited devices. Cloud has separate Single and Multi licenses.<br/><a href="#mymask-ai">Studio and Cloud gallery</a> · <a href="https://drogoz.network/login">Sign in for your individual rates</a><br/><a href="https://mymask.ai/">Website</a> · <a href="https://drogoz.network/services/MyMask/">Details</a> · <a href="https://github.com/deepdrogo/mymask-ai/blob/main/assets/MyMask-AI-Studio-4-Overview.pdf">PDF</a> · <a href="https://github.com/deepdrogo/mymask-ai#screenshots">Screenshots</a> · <a href="https://github.com/deepdrogo/mymask-ai">Repo</a></p>
 <p><b>ZOI Talks</b><br/>Browser dialer for teams that live on the phone — real calls from your own numbers, with built-in number protection.<br/><a href="https://zoitalks.com/">Website</a> · <a href="https://drogoz.network/services/zoi-dialer/">Details</a> · <a href="https://github.com/deepdrogo/zoi-talks">Repo</a></p>
 <p><b>Replika</b><br/>Precision simulation platform with Windows, Chrome and manager builds, controlled from one panel.<br/><a href="https://replika.software/">Website</a> · <a href="https://drogoz.network/services/replika/">Details</a> · <a href="https://t.me/replika_pro">Telegram</a> · <a href="https://github.com/deepdrogo/replika">Repo</a></p>
 <p><b>SafeDesk</b><br/>Standalone product — own account and billing<br/>Remote access a security team will sign off on: HMAC-signed device events, agents with shown-once credentials, an IP restriction switch, crypto billing and an immutable audit ledger — with a free client for the people receiving help.<br/><a href="https://safedesk.business/">Business</a> · <a href="https://safedesk.org/">Clients</a> · <a href="https://safedesk.business/docs">Docs</a> · <a href="https://github.com/deepdrogo/safedesk-business">Repo</a></p>
@@ -122,6 +122,31 @@ Browse the [live catalog](https://drogoz.network/#services) for current availabi
 <p><b>DrogScan</b><br/>Standalone product — own account and balance<br/>Blockchain AML intelligence: wallet risk scoring, historical risk tracking, counterparty intelligence, relationship graphs and evidence-bound AI interpretation — across 16 networks, on the web and in Telegram.<br/><a href="https://drogscan.com/">Website</a> · <a href="https://t.me/DrogScanBot">Telegram</a> · <a href="https://github.com/deepdrogo/drogscan">Repo</a></p>
 <p><b>DrogoPay</b><br/>Real-time crypto payment infrastructure — hosted checkout, address-first detection, honest handling of wrong amounts, signed API and live settlement.<br/><a href="https://drogopay.com/">Website</a> · <a href="https://drogopay.com/guide">Guide</a> · <a href="https://github.com/deepdrogo/drogopay-com">Repo</a></p>
 <p><b>Masting</b><br/>Corporate email for teams — professional mailboxes, company supervision, approved-network access and managed domains.<br/>$999/company/month after a 14-day subscription trial; three-domain combos are $399/month, including during the trial. Not bulk-email marketing.<br/><a href="https://masting.ai/">Website</a> · <a href="https://masting.ai/pricing">Pricing</a> · <a href="https://t.me/drogoz">Telegram</a> · <a href="https://github.com/deepdrogo/masting-ai">Repo</a></p>
+
+</details>
+
+<br/>
+
+### MyMask AI
+
+Preview a face swap before a call or recording. **Studio** processes video on your Windows PC. **MyMask Cloud** sends the selected frames and portrait to a hosted GPU over a stable internet connection.
+
+[View presentation](https://drogoz.network/presentation/#svc-MyMask) · [Download PDF](https://github.com/deepdrogo/mymask-ai/raw/main/assets/MyMask-AI-Studio-4-Overview.pdf) · [Full gallery](https://github.com/deepdrogo/mymask-ai#screenshots) · [Try the demo](https://mymask.ai/demo/) · [Academy](https://mymask.ai/academy/)
+
+<details>
+<summary><b>Studio, Cloud, demo and Academy screenshots</b></summary>
+<br/>
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="assets/mymask/homepage-desktop.webp"><img src="assets/mymask/homepage-desktop.webp" width="100%" alt="Studio for Windows · Use your own NVIDIA GPU."/></a><br/><b>Studio for Windows</b><br/>Use your own NVIDIA GPU.</td>
+<td width="50%" valign="top"><a href="assets/mymask/cloud-gpu.webp"><img src="assets/mymask/cloud-gpu.webp" width="100%" alt="MyMask Cloud · See how the hosted GPU processes a frame."/></a><br/><b>MyMask Cloud</b><br/>See how the hosted GPU processes a frame.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="assets/mymask/demo-swap.webp"><img src="assets/mymask/demo-swap.webp" width="100%" alt="Interactive demo · Compare the original and the preview."/></a><br/><b>Interactive demo</b><br/>Compare the original and the preview.</td>
+<td width="50%" valign="top"><a href="assets/mymask/academy-desktop.webp"><img src="assets/mymask/academy-desktop.webp" width="100%" alt="MyMask Academy · Follow the video lessons in English."/></a><br/><b>MyMask Academy</b><br/>Follow the video lessons in English.</td>
+</tr>
+</table>
 
 </details>
 
